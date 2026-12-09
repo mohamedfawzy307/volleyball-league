@@ -500,3 +500,26 @@ What the pages show overall: the sheets confirm the loaded tables match by match
 stage the feed carries, apart from the date shifts and kick-off differences recorded above.
 The Friday pages are held, and the one structural gap is 11 girls, which has no season in the
 feed at all.
+
+## Results re-match (9 Dec, after the tables were completed)
+
+The Facebook sweep's 49 result rows were matched again against the full feed
+(`tools/rematch_results.py` for staged rows, `tools/rematch_unclear.py` for rows with no stage
+in the post). One new result attached: 9 girls, 4 Dec, الأهلى 3-0 هليوبوليدو (`m9g-29`). The
+13 girls 2-1 (الغابة أ × المقاولون أ) was already in.
+
+Why the rest still do not attach, row by row class:
+
+- 32 rows are وادي دجلة النخيل, out by the user's decision.
+- 8 posts name no stage and the two teams do not identify one (فراشات نادي القاهرة × صيد
+  القطامية، بتروجيت (ب) × دجلة التجمع، فراشات نادي القاهرة × هليوبوليس، حدائق الأهرام ×
+  القاهرة، أكاديمية United Volleyball School × هليوليدو، صيد أكتوبر × القاهرة، مصر للبترول
+  (تحت ١٢ سنة) × المقاولون، مدينة نصر × القاهرة).
+- 3 name no club at all.
+- 2 have no score posted (دجلة اللوتس × النصر، 9 girls 4 Dec; زهور التجمع × هليوبوليس الشروق،
+  12 boys 7 Dec).
+- 2 name a club that is not in that stage: نادي بتروسبورت (nearest in 13 girls is القطامية بترو
+  سبورت أ) and التجمع الأول (not in 12 girls at all).
+- 2 were already in the app.
+
+The app now carries two real results: `m9g-29` and `m13g-p101`.
