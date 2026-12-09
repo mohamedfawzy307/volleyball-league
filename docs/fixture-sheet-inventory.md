@@ -148,3 +148,61 @@ the 30 daily sheets, which are the only source for the middle rounds of these fo
 competition + unordered team pair, rewrites date/time/venue and prints anything it cannot
 match. Rows modules live in `tools/sheets/`. Use it whenever the pairs are already in the
 feed; use `tools/add_round.py` to add fixtures the feed does not have.
+
+## ١٣ سنة بنات — الدور التمهيدي loaded (2026-12-09 21:25 EET)
+
+The gap is closed. The stage does have a sheet: a 10-page preliminary booklet posted
+2026-10-28 (`/downloads/2026-10-28_13girls_prelim_p01..p10.jpg`, post 1555399833272258).
+Pages 1–2 are the draw and the knockout structure; pages 3–10 are one group each.
+
+- **8 groups, 52 teams** (groups 1–4 have 6 teams, groups 5–8 have 7 teams).
+- **144 fixtures**, dates printed as ٢٠٢٦/١١/٠٤، ١١، ١٨، ٢٥، ٠٢/١٢، ٠٦/١٢ (الأحد)، ٠٩/١٢.
+  6-team groups play 5 rounds, 7-team groups 7 rounds (one bye each round).
+- Times ٥:٠٠ / ٦:٣٠ / ٨:٠٠ = 17:00 / 18:30 / 20:00, three matches per court per round.
+- Rows transcribed in `tools/sheets/g13g_rows.py`, loaded by `tools/load_g13g_prelim.py`.
+- Verification: every group is a clean single round-robin — no team appears twice in a
+  round, no pair repeats, each team plays exactly 5 (or 6) matches.
+
+The feed already held 24 13g fixtures, all stamped 2026-12-09. They turned out to be the
+printed **last round** of all 8 groups, pair for pair and court for court, so they were
+kept and the other 120 fixtures were added around them (no duplicates: the loader skips
+any pair+date already present). One small difference left as is: group 6's 9 Dec court is
+in the feed as «صالة الأهلى» and prints as «الأهلى».
+
+### 13g mapping decisions
+
+| printed | used | why |
+|---|---|---|
+| التنمية الشبابية بالجزيرة (group 4) | التنمية الشبابية بالجزيرة أ | same printed name in two groups; the feed already splits them أ/ب |
+| التنمية الشبابية بالجزيرة (group 6) | التنمية الشبابية بالجزيرة ب | same |
+| ١٥ مايو (group 2) | 15 مايو | formatting only (Arabic vs Latin digits) |
+
+New teams created for 13g (printed names, no existing 13g team matched): **حلوان** (group 5),
+**العبور أ** (group 6), **الغابة أ** (group 7), **القطامية بترو سبورت ب** (group 8). Teams are
+stage-scoped in this feed — the same printed name in another stage keeps its own id — so
+these are new even where the name exists elsewhere (e.g. حلوان in 12g).
+
+## Results attached (2026-12-09 21:25 EET)
+
+`tools/attach_results.py` attaches a posted result only when exactly one fixture in the
+stage has the same date and both teams, and the post carries a score. Dry run by default,
+`--write` to apply.
+
+Of the 31 mapped CSV rows:
+
+- **24 وادي دجلة النخيل rows** — out by the user's decision (Nakhil is not in the region's
+  table; its opponents happen to appear in the region's fixtures on the same days).
+- **1 attached**: 2026-12-06 الغابة الرياضي (أ) 2-1 المقاولون (أ) → `m13g-p101`
+  (group 7, 18:30, court الطيران). This is the first 13g result in the feed.
+- **6 unplaceable**, and why:
+  | date | stage | post | why |
+  |---|---|---|---|
+  | 2026-11-30 | 13b | أشبال ١٣أ (اسم النادي غير مذكور) 3-0 الطيران | no club named — excluded by the user's rule |
+  | 2026-12-04 | 9g | دجلة اللوتس … النصر | no score in the post; the fixture (m9g-28) is already marked played |
+  | 2026-12-04 | 9g | بنات الأهلي 3-0 هليوليدو | no 4 Dec fixture between those two teams |
+  | 2026-12-07 | 13g | مصر للبترول (١٣ أ) 3-0 بتروسبورت | 7 Dec (Monday) is not a 13g round date; no such fixture |
+  | 2026-12-07 | 12b | زهور التجمع × هليوبوليس الشروق | no 7 Dec fixture; 12b plays Fridays |
+  | 2026-12-09 | 12g | التجمع الأول (مواليد ٢٠١٥) 3-0 الغابة | 12g plays Tuesdays; 9 Dec is a Wednesday |
+
+So the fixtures for those six do not exist in any sheet read so far. If a daily sheet
+carries one of them it will show up when the daily sheets are loaded.
