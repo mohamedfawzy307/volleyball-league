@@ -544,3 +544,22 @@ The one 13 girls row that had four candidate fixtures on 9 Dec was resolved to �
 
 Feed after: 739 matches, 24 played, 6 postponed, 1 cancelled. نصر × دجلة اللوتس (9 girls,
 4 Dec) stays as it was: the table shows it played with no sets and the post has no score.
+
+## Wadi Degla El-Nakhil (9 Dec, user's call)
+
+The user confirmed that «وادي دجلة النخيل» is the same club as «وادي دجلة التجمع», so the 31
+El-Nakhil rows in the first sweep are league results after all. `tools/load_nakhil_results.py`
+reads the club as دجلة التجمع in the stage its label names (٢٠١٦ بنات = 10 girls, ٢٠١٥ = 12,
+٢٠١٧ = 10, ٢٠١٨ = 9) and matches it against that club's own fixtures only: each stage gives the
+club one match per round, so the round date picks the fixture and the printed opponent has to
+agree with it.
+
+- 25 of the 31 are inside the nine stages; 23 attached. The 6 left out are 15 and 17 year old
+  sides, which are بطولة الجمهورية, not region league.
+- 2 rows have no fixture: 12 Nov against نادي القاهرة (10 girls group does not pair them) and
+  15 Nov against نادي المعادي (no such team in 12 boys).
+- The club posts a result a day or two after the printed round date, up to three days once
+  (12 boys, 23 Nov post for the 20 Nov round). The fixture is fixed by the club's single match
+  in that round, not by the post's timestamp.
+- 18 Nov, 13 girls: the post says «بتروسبورت» and the table prints القطامية بترو سبورت أ, the
+  only Petro Sport side this club meets in the stage.

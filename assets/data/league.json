@@ -1784,9 +1784,11 @@
    "venue": "القطامية بترو سبورت",
    "home": "t19",
    "away": "t20",
-   "status": "scheduled",
+   "status": "played",
    "sets": [],
-   "group": "المجموعة الرابعة"
+   "group": "المجموعة الرابعة",
+   "homeScore": 2,
+   "awayScore": 1
   },
   {
    "id": "m-20261209-11",
@@ -2053,8 +2055,10 @@
    "venue": "العبور",
    "home": "t61",
    "away": "t62",
-   "status": "scheduled",
-   "sets": []
+   "status": "played",
+   "sets": [],
+   "homeScore": 3,
+   "awayScore": 0
   },
   {
    "id": "m-20261208-12g-08",
@@ -2269,8 +2273,10 @@
    "venue": "العبور",
    "home": "t61",
    "away": "t64",
-   "status": "scheduled",
-   "sets": []
+   "status": "played",
+   "sets": [],
+   "homeScore": 2,
+   "awayScore": 1
   },
   {
    "id": "m-20261208-12g-26",
@@ -2967,8 +2973,10 @@
    "venue": "دجلة التجمع",
    "home": "t61",
    "away": "t55",
-   "status": "scheduled",
-   "sets": []
+   "status": "played",
+   "sets": [],
+   "homeScore": 2,
+   "awayScore": 1
   },
   {
    "id": "m-20261208-12g-84",
@@ -4077,8 +4085,10 @@
    "venue": "أهلى م نصر",
    "home": "t94",
    "away": "t92",
-   "status": "scheduled",
-   "sets": []
+   "status": "played",
+   "sets": [],
+   "homeScore": 1,
+   "awayScore": 2
   },
   {
    "id": "m-20261206-11b-24",
@@ -4391,8 +4401,10 @@
    "venue": "زهور التجمع",
    "home": "t112",
    "away": "t113",
-   "status": "scheduled",
-   "sets": []
+   "status": "played",
+   "sets": [],
+   "homeScore": 0,
+   "awayScore": 3
   },
   {
    "id": "m-20261206-10g-08",
@@ -4971,8 +4983,10 @@
    "venue": "دجلة اللوتس",
    "home": "t106",
    "away": "t113",
-   "status": "scheduled",
-   "sets": []
+   "status": "played",
+   "sets": [],
+   "homeScore": 1,
+   "awayScore": 2
   },
   {
    "id": "m-20261206-10g-56",
@@ -5157,8 +5171,10 @@
    "venue": "دي سبورتس جاردينيا",
    "home": "t113",
    "away": "t109",
-   "status": "scheduled",
-   "sets": []
+   "status": "played",
+   "sets": [],
+   "homeScore": 3,
+   "awayScore": 0
   },
   {
    "id": "m-20261206-10g-71",
@@ -5793,8 +5809,10 @@
    "venue": "دجلة شيراتون ٢",
    "home": "t134",
    "away": "t135",
-   "status": "scheduled",
-   "sets": []
+   "status": "played",
+   "sets": [],
+   "homeScore": 0,
+   "awayScore": 3
   },
   {
    "id": "m9b-04",
@@ -5841,8 +5859,10 @@
    "venue": "هليوبوليس الشروق ٢",
    "home": "t135",
    "away": "t137",
-   "status": "scheduled",
-   "sets": []
+   "status": "played",
+   "sets": [],
+   "homeScore": 2,
+   "awayScore": 1
   },
   {
    "id": "m9b-08",
@@ -6205,8 +6225,10 @@
    "venue": "دجلة التجمع",
    "home": "t142",
    "away": "t143",
-   "status": "scheduled",
-   "sets": []
+   "status": "played",
+   "sets": [],
+   "homeScore": 3,
+   "awayScore": 0
   },
   {
    "id": "m9g-03",
@@ -6421,8 +6443,10 @@
    "venue": "الشمس",
    "home": "t142",
    "away": "t146",
-   "status": "scheduled",
-   "sets": []
+   "status": "played",
+   "sets": [],
+   "homeScore": 3,
+   "awayScore": 0
   },
   {
    "id": "m9g-21",
@@ -6481,8 +6505,10 @@
    "venue": "دجلة المعادى",
    "home": "t142",
    "away": "t148",
-   "status": "scheduled",
-   "sets": []
+   "status": "played",
+   "sets": [],
+   "homeScore": 3,
+   "awayScore": 0
   },
   {
    "id": "m9g-26",
@@ -6979,8 +7005,10 @@
    "venue": "دجلة التجمع",
    "home": "t159",
    "away": "t165",
-   "status": "scheduled",
-   "sets": []
+   "status": "played",
+   "sets": [],
+   "homeScore": 2,
+   "awayScore": 1
   },
   {
    "id": "m10b-11",
@@ -7619,8 +7647,10 @@
    "venue": "م ش التجمع",
    "home": "t168",
    "away": "t181",
-   "status": "scheduled",
-   "sets": []
+   "status": "played",
+   "sets": [],
+   "homeScore": 3,
+   "awayScore": 0
   },
   {
    "id": "m12b-24",
@@ -8547,9 +8577,11 @@
    "venue": "دجلة التجمع",
    "home": "t200",
    "away": "t201",
-   "status": "scheduled",
+   "status": "played",
    "sets": [],
-   "group": "الدور التمهيدي — المجموعة الرابعة"
+   "group": "الدور التمهيدي — المجموعة الرابعة",
+   "homeScore": 3,
+   "awayScore": 0
   },
   {
    "id": "m13b-34",
@@ -8573,9 +8605,11 @@
    "venue": "الشمس",
    "home": "t199",
    "away": "t200",
-   "status": "scheduled",
+   "status": "played",
    "sets": [],
-   "group": "الدور التمهيدي — المجموعة الرابعة"
+   "group": "الدور التمهيدي — المجموعة الرابعة",
+   "homeScore": 0,
+   "awayScore": 3
   },
   {
    "id": "m13b-36",
@@ -8612,9 +8646,11 @@
    "venue": "العبور",
    "home": "t202",
    "away": "t200",
-   "status": "scheduled",
+   "status": "played",
    "sets": [],
-   "group": "الدور التمهيدي — المجموعة الرابعة"
+   "group": "الدور التمهيدي — المجموعة الرابعة",
+   "homeScore": 0,
+   "awayScore": 3
   },
   {
    "id": "m13b-39",
@@ -8677,9 +8713,11 @@
    "venue": "م ش التجمع",
    "home": "t200",
    "away": "t203",
-   "status": "scheduled",
+   "status": "played",
    "sets": [],
-   "group": "الدور التمهيدي — المجموعة الرابعة"
+   "group": "الدور التمهيدي — المجموعة الرابعة",
+   "homeScore": 3,
+   "awayScore": 0
   },
   {
    "id": "m13b-44",
@@ -9184,9 +9222,11 @@
    "venue": "الشمس",
    "home": "t19",
    "away": "t22",
-   "status": "scheduled",
+   "status": "played",
    "sets": [],
-   "group": "المجموعة الرابعة"
+   "group": "المجموعة الرابعة",
+   "homeScore": 3,
+   "awayScore": 0
   },
   {
    "id": "m13g-p038",
@@ -9249,9 +9289,11 @@
    "venue": "دجلة التجمع",
    "home": "t19",
    "away": "t24",
-   "status": "scheduled",
+   "status": "played",
    "sets": [],
-   "group": "المجموعة الرابعة"
+   "group": "المجموعة الرابعة",
+   "homeScore": 3,
+   "awayScore": 0
   },
   {
    "id": "m13g-p043",
@@ -9262,9 +9304,11 @@
    "venue": "م ش الجزيرة",
    "home": "t19",
    "away": "t23",
-   "status": "scheduled",
+   "status": "played",
    "sets": [],
-   "group": "المجموعة الرابعة"
+   "group": "المجموعة الرابعة",
+   "homeScore": 3,
+   "awayScore": 0
   },
   {
    "id": "m13g-p044",
@@ -10493,8 +10537,10 @@
    "venue": "دجلة المعادى ٢",
    "home": "t124",
    "away": "t113",
-   "status": "scheduled",
-   "sets": []
+   "status": "played",
+   "sets": [],
+   "homeScore": 1,
+   "awayScore": 2
   },
   {
    "id": "m-20261119-10g-g12",
