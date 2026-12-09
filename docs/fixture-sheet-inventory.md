@@ -284,5 +284,24 @@ is the true kick-off and only the region can say which.
 The feed has all of them on 1 Dec from the amended table, so nothing was added: this is a
 one-day shift, not a missing fixture.
 
-Pages not read yet: 11-19, 11-20, 11-21, 11-23, 11-26, 11-27, 11-28, 12-03, 12-04, 12-05,
-12-07 (filenames; printed dates to be taken from each banner).
+**One open question — 11 boys, Friday 20 Nov.** `2026-11-19_daily-d49cd81a.jpg` prints
+٢٠٢٦/١١/٢٠ and carries ten rows of «براعم ١١ بنات مواليد ٢٠١٦» (row 8 printed «ملغى») and
+five rows of «براعم ١١ بنين مواليد ٢٠١٦»:
+
+| # | match | time | court |
+|---|---|---|---|
+| 11 | هليوبوليس الشروق × دجلة شيراتون | 13:00 | هليوبوليس الشروق ٢ |
+| 12 | دجلة التجمع × زهور مدينة نصر | 14:00 | هليوبوليس الشروق ٢ |
+| 13 | الشمس × بترو جيت ب | 13:00 | مونديال |
+| 14 | الأهلى × دجلة المعادى | 14:00 | مونديال |
+| 15 | بترو جيت أ × العبور | 15:00 | مونديال |
+
+None of the five is in the feed's 11b, and 11b's own amended table has no Friday round at
+all — its 42 fixtures are Thursdays only. Two of the five name «بترو جيت أ» and «بترو جيت ب»
+where the league has one «بترو جيت». Either this is an extra 11b round that the amended
+table never carried, or a different competition printed on the same letterhead. It was left
+out rather than guessed; it needs the region's word, or a later sheet that lists the same
+five again.
+
+Pages not read yet: 11-21, 11-23, 11-26, 11-27, 11-28, 12-03, 12-04, 12-05, 12-07
+(filenames; printed dates to be taken from each banner).
