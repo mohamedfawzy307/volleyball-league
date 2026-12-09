@@ -206,3 +206,57 @@ Of the 31 mapped CSV rows:
 
 So the fixtures for those six do not exist in any sheet read so far. If a daily sheet
 carries one of them it will show up when the daily sheets are loaded.
+
+## The daily sheets — read against the feed (2026-12-09 21:30 EET)
+
+**The filenames are one day behind the sheets.** Every page carries its own printed date in
+the banner («مباريات يوم …»), and several files are named for the day they were scanned.
+`2026-11-06_daily-3f9b7e86.jpg` prints ٢٠٢٦/١١/٠٧; `2026-12-09_daily-e78ce59e.jpg` prints
+٢٠٢٦/١٢/١٠. Always take the printed date (the user's rule).
+
+Each page has two stage bands, printed sideways in the المرحلة column: the long band is
+usually the girls stage, the short green band the boys stage. Read the band, not the teams.
+
+Method: rows are transcribed into `tools/sheets/daily/<printed-date>.json`, then
+`python3 tools/check_daily.py` matches every row against the feed by stage + printed date +
+the two teams, and prints FOUND / MISS / AMBIG plus any difference in time or court.
+
+Pages read so far:
+
+| file | printed | bands | result |
+|---|---|---|---|
+| 2026-11-04 | 2026-11-04 | 17 سنة (final, 2 rows) + 13g | 13g round 1, 24/24 found, same times and courts |
+| 2026-11-06 | 2026-11-07 | 10 boys (5) + 10g (15) | 20/20 found |
+| 2026-11-07 | 2026-11-08 | 12 boys + 13 boys | out of the four stages |
+| 2026-11-09 | 2026-11-10 | 12g (19) | 19/19 found |
+| 2026-11-10 | 2026-11-11 | 13g (24) | 24/24 found, same times and courts |
+| 2026-11-11 | 2026-11-12 | 11 girls (14) + 11b (6) | 11b 6/6 found |
+| 2026-11-12 | 2026-11-13 | 9 girls (8) + 9 boys (5) | out of the four stages |
+| 2026-12-09 | 2026-12-10 | 11 girls (14) + 11b (6) | 11b 6/6 found |
+
+Not one row so far is a fixture the feed lacks, and no pair is on a date the feed does not
+have. The daily sheets confirm the tables already loaded rather than adding to them. The
+one real difference they carry is **postponements**: a row printed «مؤجل» in the time and
+court columns was called off that day, while the amended table (and so the feed) still
+carries its slot.
+
+Postponements found:
+
+- **12g, 10/11**: القاهرة × الأهلى، الصيد بالقطامية × التنمية الشبابية بالجزيرة، الجزيرة ×
+  الجيش — all three at الجزيرة, all «مؤجل» on the day. The feed has them at 17:00 / 18:30 /
+  20:00 from the amended table.
+- **10 boys, 7/11**: العبور × دجلة شيراتون and هليوبوليس الشروق × دجلة التجمع — «مؤجل»;
+  the feed has 18:00 / 19:00 at هليوبوليس الشروق.
+- **10g, 7/11**: دي سبورتس × سيتى كلوب العبور — «مؤجل»; the feed has 17:00 at م ش التجمع.
+
+No new date is printed for any of them anywhere on the page, so nothing was changed: the
+fixtures stay where the amended table puts them, and the app shows them as past with
+«النتيجة لم تحدد بعد», which is the honest reading.
+
+One time difference worth noting: 12g 10/11 دجلة المعادى × حلوان prints 6:00 on the day
+sheet and sits at 17:00 in the feed (amended table). The amended table wins; the day sheet
+is the earlier version.
+
+Pages not read yet: 11-14, 11-16, 11-17, 11-18, 11-19, 11-20, 11-21, 11-23, 11-24, 11-25,
+11-26, 11-27, 11-28, 11-30, 12-01, 12-02, 12-03, 12-04, 12-05, 12-07, 12-08 (filenames;
+printed dates to be taken from each banner).

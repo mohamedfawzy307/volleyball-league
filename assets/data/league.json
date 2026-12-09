@@ -1619,7 +1619,8 @@
    "home": "t01",
    "away": "t02",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الأولى"
   },
   {
    "id": "m-20261209-02",
@@ -1631,7 +1632,8 @@
    "home": "t03",
    "away": "t04",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الأولى"
   },
   {
    "id": "m-20261209-03",
@@ -1643,7 +1645,8 @@
    "home": "t05",
    "away": "t06",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الأولى"
   },
   {
    "id": "m-20261209-04",
@@ -1655,7 +1658,8 @@
    "home": "t07",
    "away": "t08",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثانية"
   },
   {
    "id": "m-20261209-05",
@@ -1667,7 +1671,8 @@
    "home": "t09",
    "away": "t10",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثانية"
   },
   {
    "id": "m-20261209-06",
@@ -1679,7 +1684,8 @@
    "home": "t11",
    "away": "t12",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثانية"
   },
   {
    "id": "m-20261209-07",
@@ -1691,7 +1697,8 @@
    "home": "t13",
    "away": "t14",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثالثة"
   },
   {
    "id": "m-20261209-08",
@@ -1703,7 +1710,8 @@
    "home": "t15",
    "away": "t16",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثالثة"
   },
   {
    "id": "m-20261209-09",
@@ -1715,7 +1723,8 @@
    "home": "t17",
    "away": "t18",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثالثة"
   },
   {
    "id": "m-20261209-10",
@@ -1727,7 +1736,8 @@
    "home": "t19",
    "away": "t20",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الرابعة"
   },
   {
    "id": "m-20261209-11",
@@ -1739,7 +1749,8 @@
    "home": "t21",
    "away": "t22",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الرابعة"
   },
   {
    "id": "m-20261209-12",
@@ -1751,7 +1762,8 @@
    "home": "t23",
    "away": "t24",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الرابعة"
   },
   {
    "id": "m-20261209-13",
@@ -1763,7 +1775,8 @@
    "home": "t25",
    "away": "t26",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الخامسة"
   },
   {
    "id": "m-20261209-14",
@@ -1775,7 +1788,8 @@
    "home": "t27",
    "away": "t28",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الخامسة"
   },
   {
    "id": "m-20261209-15",
@@ -1787,7 +1801,8 @@
    "home": "t29",
    "away": "t30",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الخامسة"
   },
   {
    "id": "m-20261209-16",
@@ -1799,7 +1814,8 @@
    "home": "t31",
    "away": "t32",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السادسة"
   },
   {
    "id": "m-20261209-17",
@@ -1811,7 +1827,8 @@
    "home": "t33",
    "away": "t34",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السادسة"
   },
   {
    "id": "m-20261209-18",
@@ -1823,7 +1840,8 @@
    "home": "t35",
    "away": "t36",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السادسة"
   },
   {
    "id": "m-20261209-19",
@@ -1835,7 +1853,8 @@
    "home": "t37",
    "away": "t38",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السابعة"
   },
   {
    "id": "m-20261209-20",
@@ -1847,7 +1866,8 @@
    "home": "t39",
    "away": "t40",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السابعة"
   },
   {
    "id": "m-20261209-21",
@@ -1859,7 +1879,8 @@
    "home": "t41",
    "away": "t42",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السابعة"
   },
   {
    "id": "m-20261209-22",
@@ -1871,7 +1892,8 @@
    "home": "t43",
    "away": "t44",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثامنة"
   },
   {
    "id": "m-20261209-23",
@@ -1883,7 +1905,8 @@
    "home": "t45",
    "away": "t46",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثامنة"
   },
   {
    "id": "m-20261209-24",
@@ -1895,7 +1918,8 @@
    "home": "t47",
    "away": "t48",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثامنة"
   },
   {
    "id": "m-20261208-12g-01",
@@ -8602,7 +8626,8 @@
    "home": "t04",
    "away": "t01",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الأولى"
   },
   {
    "id": "m13g-p002",
@@ -8614,7 +8639,8 @@
    "home": "t03",
    "away": "t05",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الأولى"
   },
   {
    "id": "m13g-p003",
@@ -8626,7 +8652,8 @@
    "home": "t02",
    "away": "t06",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الأولى"
   },
   {
    "id": "m13g-p004",
@@ -8638,7 +8665,8 @@
    "home": "t06",
    "away": "t01",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الأولى"
   },
   {
    "id": "m13g-p005",
@@ -8650,7 +8678,8 @@
    "home": "t02",
    "away": "t03",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الأولى"
   },
   {
    "id": "m13g-p006",
@@ -8662,7 +8691,8 @@
    "home": "t05",
    "away": "t04",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الأولى"
   },
   {
    "id": "m13g-p007",
@@ -8674,7 +8704,8 @@
    "home": "t05",
    "away": "t02",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الأولى"
   },
   {
    "id": "m13g-p008",
@@ -8686,7 +8717,8 @@
    "home": "t06",
    "away": "t04",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الأولى"
   },
   {
    "id": "m13g-p009",
@@ -8698,7 +8730,8 @@
    "home": "t03",
    "away": "t01",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الأولى"
   },
   {
    "id": "m13g-p010",
@@ -8710,7 +8743,8 @@
    "home": "t02",
    "away": "t04",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الأولى"
   },
   {
    "id": "m13g-p011",
@@ -8722,7 +8756,8 @@
    "home": "t03",
    "away": "t06",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الأولى"
   },
   {
    "id": "m13g-p012",
@@ -8734,7 +8769,8 @@
    "home": "t01",
    "away": "t05",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الأولى"
   },
   {
    "id": "m13g-p013",
@@ -8746,7 +8782,8 @@
    "home": "t10",
    "away": "t07",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثانية"
   },
   {
    "id": "m13g-p014",
@@ -8758,7 +8795,8 @@
    "home": "t09",
    "away": "t11",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثانية"
   },
   {
    "id": "m13g-p015",
@@ -8770,7 +8808,8 @@
    "home": "t08",
    "away": "t12",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثانية"
   },
   {
    "id": "m13g-p016",
@@ -8782,7 +8821,8 @@
    "home": "t08",
    "away": "t09",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثانية"
   },
   {
    "id": "m13g-p017",
@@ -8794,7 +8834,8 @@
    "home": "t11",
    "away": "t10",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثانية"
   },
   {
    "id": "m13g-p018",
@@ -8806,7 +8847,8 @@
    "home": "t12",
    "away": "t07",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثانية"
   },
   {
    "id": "m13g-p019",
@@ -8818,7 +8860,8 @@
    "home": "t12",
    "away": "t10",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثانية"
   },
   {
    "id": "m13g-p020",
@@ -8830,7 +8873,8 @@
    "home": "t08",
    "away": "t11",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثانية"
   },
   {
    "id": "m13g-p021",
@@ -8842,7 +8886,8 @@
    "home": "t09",
    "away": "t07",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثانية"
   },
   {
    "id": "m13g-p022",
@@ -8854,7 +8899,8 @@
    "home": "t12",
    "away": "t09",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثانية"
   },
   {
    "id": "m13g-p023",
@@ -8866,7 +8912,8 @@
    "home": "t11",
    "away": "t07",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثانية"
   },
   {
    "id": "m13g-p024",
@@ -8878,7 +8925,8 @@
    "home": "t10",
    "away": "t08",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثانية"
   },
   {
    "id": "m13g-p025",
@@ -8890,7 +8938,8 @@
    "home": "t14",
    "away": "t17",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثالثة"
   },
   {
    "id": "m13g-p026",
@@ -8902,7 +8951,8 @@
    "home": "t13",
    "away": "t15",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثالثة"
   },
   {
    "id": "m13g-p027",
@@ -8914,7 +8964,8 @@
    "home": "t18",
    "away": "t16",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثالثة"
   },
   {
    "id": "m13g-p028",
@@ -8926,7 +8977,8 @@
    "home": "t17",
    "away": "t16",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثالثة"
   },
   {
    "id": "m13g-p029",
@@ -8938,7 +8990,8 @@
    "home": "t13",
    "away": "t18",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثالثة"
   },
   {
    "id": "m13g-p030",
@@ -8950,7 +9003,8 @@
    "home": "t14",
    "away": "t15",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثالثة"
   },
   {
    "id": "m13g-p031",
@@ -8962,7 +9016,8 @@
    "home": "t16",
    "away": "t14",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثالثة"
   },
   {
    "id": "m13g-p032",
@@ -8974,7 +9029,8 @@
    "home": "t18",
    "away": "t15",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثالثة"
   },
   {
    "id": "m13g-p033",
@@ -8986,7 +9042,8 @@
    "home": "t13",
    "away": "t17",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثالثة"
   },
   {
    "id": "m13g-p034",
@@ -8998,7 +9055,8 @@
    "home": "t14",
    "away": "t18",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثالثة"
   },
   {
    "id": "m13g-p035",
@@ -9010,7 +9068,8 @@
    "home": "t15",
    "away": "t17",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثالثة"
   },
   {
    "id": "m13g-p036",
@@ -9022,7 +9081,8 @@
    "home": "t16",
    "away": "t13",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثالثة"
   },
   {
    "id": "m13g-p037",
@@ -9034,7 +9094,8 @@
    "home": "t19",
    "away": "t22",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الرابعة"
   },
   {
    "id": "m13g-p038",
@@ -9046,7 +9107,8 @@
    "home": "t20",
    "away": "t24",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الرابعة"
   },
   {
    "id": "m13g-p039",
@@ -9058,7 +9120,8 @@
    "home": "t21",
    "away": "t23",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الرابعة"
   },
   {
    "id": "m13g-p040",
@@ -9070,7 +9133,8 @@
    "home": "t22",
    "away": "t23",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الرابعة"
   },
   {
    "id": "m13g-p041",
@@ -9082,7 +9146,8 @@
    "home": "t20",
    "away": "t21",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الرابعة"
   },
   {
    "id": "m13g-p042",
@@ -9094,7 +9159,8 @@
    "home": "t19",
    "away": "t24",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الرابعة"
   },
   {
    "id": "m13g-p043",
@@ -9106,7 +9172,8 @@
    "home": "t19",
    "away": "t23",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الرابعة"
   },
   {
    "id": "m13g-p044",
@@ -9118,7 +9185,8 @@
    "home": "t22",
    "away": "t20",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الرابعة"
   },
   {
    "id": "m13g-p045",
@@ -9130,7 +9198,8 @@
    "home": "t24",
    "away": "t21",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الرابعة"
   },
   {
    "id": "m13g-p046",
@@ -9142,7 +9211,8 @@
    "home": "t22",
    "away": "t24",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الرابعة"
   },
   {
    "id": "m13g-p047",
@@ -9154,7 +9224,8 @@
    "home": "t21",
    "away": "t19",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الرابعة"
   },
   {
    "id": "m13g-p048",
@@ -9166,7 +9237,8 @@
    "home": "t20",
    "away": "t23",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الرابعة"
   },
   {
    "id": "m13g-p049",
@@ -9178,7 +9250,8 @@
    "home": "t28",
    "away": "t26",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الخامسة"
   },
   {
    "id": "m13g-p050",
@@ -9190,7 +9263,8 @@
    "home": "t204",
    "away": "t30",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الخامسة"
   },
   {
    "id": "m13g-p051",
@@ -9202,7 +9276,8 @@
    "home": "t25",
    "away": "t29",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الخامسة"
   },
   {
    "id": "m13g-p052",
@@ -9214,7 +9289,8 @@
    "home": "t28",
    "away": "t29",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الخامسة"
   },
   {
    "id": "m13g-p053",
@@ -9226,7 +9302,8 @@
    "home": "t204",
    "away": "t25",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الخامسة"
   },
   {
    "id": "m13g-p054",
@@ -9238,7 +9315,8 @@
    "home": "t27",
    "away": "t26",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الخامسة"
   },
   {
    "id": "m13g-p055",
@@ -9250,7 +9328,8 @@
    "home": "t27",
    "away": "t30",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الخامسة"
   },
   {
    "id": "m13g-p056",
@@ -9262,7 +9341,8 @@
    "home": "t28",
    "away": "t204",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الخامسة"
   },
   {
    "id": "m13g-p057",
@@ -9274,7 +9354,8 @@
    "home": "t26",
    "away": "t29",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الخامسة"
   },
   {
    "id": "m13g-p058",
@@ -9286,7 +9367,8 @@
    "home": "t25",
    "away": "t30",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الخامسة"
   },
   {
    "id": "m13g-p059",
@@ -9298,7 +9380,8 @@
    "home": "t29",
    "away": "t27",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الخامسة"
   },
   {
    "id": "m13g-p060",
@@ -9310,7 +9393,8 @@
    "home": "t204",
    "away": "t26",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الخامسة"
   },
   {
    "id": "m13g-p061",
@@ -9322,7 +9406,8 @@
    "home": "t25",
    "away": "t27",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الخامسة"
   },
   {
    "id": "m13g-p062",
@@ -9334,7 +9419,8 @@
    "home": "t204",
    "away": "t29",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الخامسة"
   },
   {
    "id": "m13g-p063",
@@ -9346,7 +9432,8 @@
    "home": "t28",
    "away": "t30",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الخامسة"
   },
   {
    "id": "m13g-p064",
@@ -9358,7 +9445,8 @@
    "home": "t25",
    "away": "t28",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الخامسة"
   },
   {
    "id": "m13g-p065",
@@ -9370,7 +9458,8 @@
    "home": "t27",
    "away": "t204",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الخامسة"
   },
   {
    "id": "m13g-p066",
@@ -9382,7 +9471,8 @@
    "home": "t30",
    "away": "t26",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الخامسة"
   },
   {
    "id": "m13g-p067",
@@ -9394,7 +9484,8 @@
    "home": "t205",
    "away": "t35",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السادسة"
   },
   {
    "id": "m13g-p068",
@@ -9406,7 +9497,8 @@
    "home": "t34",
    "away": "t36",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السادسة"
   },
   {
    "id": "m13g-p069",
@@ -9418,7 +9510,8 @@
    "home": "t31",
    "away": "t33",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السادسة"
   },
   {
    "id": "m13g-p070",
@@ -9430,7 +9523,8 @@
    "home": "t33",
    "away": "t32",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السادسة"
   },
   {
    "id": "m13g-p071",
@@ -9442,7 +9536,8 @@
    "home": "t34",
    "away": "t205",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السادسة"
   },
   {
    "id": "m13g-p072",
@@ -9454,7 +9549,8 @@
    "home": "t36",
    "away": "t31",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السادسة"
   },
   {
    "id": "m13g-p073",
@@ -9466,7 +9562,8 @@
    "home": "t35",
    "away": "t32",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السادسة"
   },
   {
    "id": "m13g-p074",
@@ -9478,7 +9575,8 @@
    "home": "t36",
    "away": "t33",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السادسة"
   },
   {
    "id": "m13g-p075",
@@ -9490,7 +9588,8 @@
    "home": "t205",
    "away": "t31",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السادسة"
   },
   {
    "id": "m13g-p076",
@@ -9502,7 +9601,8 @@
    "home": "t35",
    "away": "t34",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السادسة"
   },
   {
    "id": "m13g-p077",
@@ -9514,7 +9614,8 @@
    "home": "t32",
    "away": "t36",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السادسة"
   },
   {
    "id": "m13g-p078",
@@ -9526,7 +9627,8 @@
    "home": "t33",
    "away": "t205",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السادسة"
   },
   {
    "id": "m13g-p079",
@@ -9538,7 +9640,8 @@
    "home": "t205",
    "away": "t36",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السادسة"
   },
   {
    "id": "m13g-p080",
@@ -9550,7 +9653,8 @@
    "home": "t31",
    "away": "t35",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السادسة"
   },
   {
    "id": "m13g-p081",
@@ -9562,7 +9666,8 @@
    "home": "t34",
    "away": "t32",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السادسة"
   },
   {
    "id": "m13g-p082",
@@ -9574,7 +9679,8 @@
    "home": "t34",
    "away": "t31",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السادسة"
   },
   {
    "id": "m13g-p083",
@@ -9586,7 +9692,8 @@
    "home": "t35",
    "away": "t33",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السادسة"
   },
   {
    "id": "m13g-p084",
@@ -9598,7 +9705,8 @@
    "home": "t32",
    "away": "t205",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السادسة"
   },
   {
    "id": "m13g-p085",
@@ -9610,7 +9718,8 @@
    "home": "t38",
    "away": "t40",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السابعة"
   },
   {
    "id": "m13g-p086",
@@ -9622,7 +9731,8 @@
    "home": "t39",
    "away": "t41",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السابعة"
   },
   {
    "id": "m13g-p087",
@@ -9634,7 +9744,8 @@
    "home": "t206",
    "away": "t42",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السابعة"
   },
   {
    "id": "m13g-p088",
@@ -9646,7 +9757,8 @@
    "home": "t37",
    "away": "t40",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السابعة"
   },
   {
    "id": "m13g-p089",
@@ -9658,7 +9770,8 @@
    "home": "t38",
    "away": "t41",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السابعة"
   },
   {
    "id": "m13g-p090",
@@ -9670,7 +9783,8 @@
    "home": "t39",
    "away": "t206",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السابعة"
   },
   {
    "id": "m13g-p091",
@@ -9682,7 +9796,8 @@
    "home": "t40",
    "away": "t41",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السابعة"
   },
   {
    "id": "m13g-p092",
@@ -9694,7 +9809,8 @@
    "home": "t38",
    "away": "t206",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السابعة"
   },
   {
    "id": "m13g-p093",
@@ -9706,7 +9822,8 @@
    "home": "t37",
    "away": "t42",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السابعة"
   },
   {
    "id": "m13g-p094",
@@ -9718,7 +9835,8 @@
    "home": "t37",
    "away": "t41",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السابعة"
   },
   {
    "id": "m13g-p095",
@@ -9730,7 +9848,8 @@
    "home": "t42",
    "away": "t39",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السابعة"
   },
   {
    "id": "m13g-p096",
@@ -9742,7 +9861,8 @@
    "home": "t206",
    "away": "t40",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السابعة"
   },
   {
    "id": "m13g-p097",
@@ -9754,7 +9874,8 @@
    "home": "t37",
    "away": "t39",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السابعة"
   },
   {
    "id": "m13g-p098",
@@ -9766,7 +9887,8 @@
    "home": "t41",
    "away": "t206",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السابعة"
   },
   {
    "id": "m13g-p099",
@@ -9778,7 +9900,8 @@
    "home": "t42",
    "away": "t38",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السابعة"
   },
   {
    "id": "m13g-p100",
@@ -9790,7 +9913,8 @@
    "home": "t40",
    "away": "t42",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السابعة"
   },
   {
    "id": "m13g-p101",
@@ -9804,7 +9928,8 @@
    "status": "played",
    "sets": [],
    "homeScore": 2,
-   "awayScore": 1
+   "awayScore": 1,
+   "group": "المجموعة السابعة"
   },
   {
    "id": "m13g-p102",
@@ -9816,7 +9941,8 @@
    "home": "t38",
    "away": "t39",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة السابعة"
   },
   {
    "id": "m13g-p103",
@@ -9828,7 +9954,8 @@
    "home": "t45",
    "away": "t47",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثامنة"
   },
   {
    "id": "m13g-p104",
@@ -9840,7 +9967,8 @@
    "home": "t48",
    "away": "t44",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثامنة"
   },
   {
    "id": "m13g-p105",
@@ -9852,7 +9980,8 @@
    "home": "t207",
    "away": "t43",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثامنة"
   },
   {
    "id": "m13g-p106",
@@ -9864,7 +9993,8 @@
    "home": "t46",
    "away": "t47",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثامنة"
   },
   {
    "id": "m13g-p107",
@@ -9876,7 +10006,8 @@
    "home": "t207",
    "away": "t48",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثامنة"
   },
   {
    "id": "m13g-p108",
@@ -9888,7 +10019,8 @@
    "home": "t45",
    "away": "t44",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثامنة"
   },
   {
    "id": "m13g-p109",
@@ -9900,7 +10032,8 @@
    "home": "t207",
    "away": "t45",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثامنة"
   },
   {
    "id": "m13g-p110",
@@ -9912,7 +10045,8 @@
    "home": "t43",
    "away": "t46",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثامنة"
   },
   {
    "id": "m13g-p111",
@@ -9924,7 +10058,8 @@
    "home": "t44",
    "away": "t47",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثامنة"
   },
   {
    "id": "m13g-p112",
@@ -9936,7 +10071,8 @@
    "home": "t46",
    "away": "t44",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثامنة"
   },
   {
    "id": "m13g-p113",
@@ -9948,7 +10084,8 @@
    "home": "t47",
    "away": "t207",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثامنة"
   },
   {
    "id": "m13g-p114",
@@ -9960,7 +10097,8 @@
    "home": "t43",
    "away": "t48",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثامنة"
   },
   {
    "id": "m13g-p115",
@@ -9972,7 +10110,8 @@
    "home": "t207",
    "away": "t44",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثامنة"
   },
   {
    "id": "m13g-p116",
@@ -9984,7 +10123,8 @@
    "home": "t45",
    "away": "t43",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثامنة"
   },
   {
    "id": "m13g-p117",
@@ -9996,7 +10136,8 @@
    "home": "t48",
    "away": "t46",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثامنة"
   },
   {
    "id": "m13g-p118",
@@ -10008,7 +10149,8 @@
    "home": "t48",
    "away": "t45",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثامنة"
   },
   {
    "id": "m13g-p119",
@@ -10020,7 +10162,8 @@
    "home": "t43",
    "away": "t47",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثامنة"
   },
   {
    "id": "m13g-p120",
@@ -10032,7 +10175,8 @@
    "home": "t46",
    "away": "t207",
    "status": "scheduled",
-   "sets": []
+   "sets": [],
+   "group": "المجموعة الثامنة"
   }
  ]
 }

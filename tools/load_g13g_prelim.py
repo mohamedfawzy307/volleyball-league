@@ -93,7 +93,7 @@ def main():
                 continue
             new_matches.append({
                 'id': '%s%03d' % (PREFIX, len(new_matches) + 1),
-                'seasonId': SEASON, 'tournamentId': TOUR, 'round': g['name'],
+                'seasonId': SEASON, 'tournamentId': TOUR, 'round': g['name'], 'group': g['name'],
                 'date': '%sT%s:00' % (date, time), 'venue': venue,
                 'home': h, 'away': a, 'status': 'scheduled', 'sets': [],
             })
