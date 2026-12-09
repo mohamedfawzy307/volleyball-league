@@ -320,6 +320,19 @@ The 18 Nov page carries groups 2-8 only, so group 1's round 3 is not on it: it w
 on **Sunday 22 Nov**, not Wednesday 18 Nov. The feed keeps the booklet's 18 Nov. Another
 one-day-plus shift, same class as the 12g 1-2 Dec case; recorded, not changed.
 
+**Sunday 29 Nov — loaded (9 fixtures).** `2026-11-28_daily-0abe4449.jpg` prints ٢٠٢٦/١١/٢٩,
+bands «براعم ١٢ بنين مواليد ٢٠١٥» (rows 1-8, out of scope) and «براعم ١٢ بنات مواليد ٢٠١٥»
+(rows 9-19). The 12g part carries nine matches in four printed groups, and **none of the nine
+pairs exists anywhere in the 12g table**, so they are real gaps rather than reschedules:
+added as `m-20261129-12g-01..09` with that date, court and time (loader
+`tools/load_12g_1129.py`). Group الأولى: الأهلى × هليوبوليدو 18:00 هليوبوليس، هليوبوليس ×
+الشرطة 19:30 هليوبوليس. الثانية: العبور أ × الطيران 18:00 دجلة المعادى، دجلة المعادى × زهور
+مدينة نصر 19:30 دجلة المعادى. الثالثة: زهور التجمع × بترو جيت 18:00 مصر للبترول، مصر
+للبترول × دجلة شيراتون 19:30 مصر للبترول. الرابعة: العبور ب × الصيد بالقطامية 17:00
+المقاولون، دجلة التجمع × الشمس 18:30 المقاولون، المقاولون × التنمية الشبابية بالتجمع 20:00
+المقاولون. The sheet prints no round number, so these sit outside the eight numbered 12g
+rounds; standings will show them as an extra round.
+
 **Friday 27 Nov — held, not loaded.** `2026-11-26_daily-b1147c71.jpg` prints ٢٠٢٦/١١/٢٧ and
 carries ten rows on a day none of these stages has a round on:
 
