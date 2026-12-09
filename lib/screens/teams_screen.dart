@@ -273,13 +273,14 @@ class _SeasonBlock extends StatelessWidget {
                     ),
                     const SizedBox(width: 8),
                     Text(
-                      match.phaseLabel,
+                      match.statusLabel,
                       style: TextStyle(
                         fontSize: 11.5,
                         fontWeight: FontWeight.w700,
                         color: switch (match.phase) {
                           MatchPhase.played => kPrimary,
                           MatchPhase.ended => kInkSoft,
+                          MatchPhase.postponed => kAccent,
                           MatchPhase.upcoming => kAccent,
                         },
                       ),

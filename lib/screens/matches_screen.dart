@@ -21,8 +21,15 @@ class _MatchesScreenState extends State<MatchesScreen> {
     final LeagueStore store = LeagueStore.instance;
     final List<LeagueMatch> all = store.seasonMatches;
     final List<LeagueMatch> shown = switch (_filter) {
-      1 => all.where((LeagueMatch m) => m.phase == MatchPhase.upcoming).toList(),
-      2 => all.where((LeagueMatch m) => m.phase != MatchPhase.upcoming).toList(),
+      1 => all
+          .where((LeagueMatch m) =>
+              m.phase == MatchPhase.upcoming ||
+              m.phase == MatchPhase.postponed)
+          .toList(),
+      2 => all
+          .where((LeagueMatch m) =>
+              m.phase == MatchPhase.played || m.phase == MatchPhase.ended)
+          .toList(),
       _ => all,
     };
 
@@ -151,11 +158,18 @@ class _MatchCard extends StatelessWidget {
         children: <Widget>[
           Row(
             children: <Widget>[
-              Text(
-                '${formatDate(match.date)} · ${formatTime(match.date)}',
-                style: const TextStyle(fontSize: 11.5, color: kInkSoft),
+              Expanded(
+                child: Text(
+                  '${formatDate(match.date)} · ${formatTime(match.date)}',
+                  overflow: TextOverflow.ellipsis,
+                  style: const TextStyle(fontSize: 11.5, color: kInkSoft),
+                ),
               ),
-              const Spacer(),
+              const SizedBox(width: 6),
+              if (match.isPostponed) ...<Widget>[
+                const _Chip(label: 'مؤجل', color: kAccent),
+                const SizedBox(width: 4),
+              ],
               _PhaseChip(match: match),
               const SizedBox(width: 6),
               if (hasVideo)
@@ -225,6 +239,8 @@ class _MatchCard extends StatelessWidget {
 /// شريحة حالة المباراة: «انتهت + النتيجة» لو فيه نتيجة حقيقية،
 /// وغير كده «النتيجة لم تحدد بعد» — للمباريات اللي معادها عدّى من غير
 /// نتيجة واللي لسه هتلعب، من غير ما نلمس المعاد أو نخفي المباراة.
+/// المباراة المؤجلة بتاخد شريحة «مؤجل» جنبها، ونتيجتها بتفضل
+/// «النتيجة لم تحدد بعد».
 class _PhaseChip extends StatelessWidget {
   const _PhaseChip({required this.match});
 
@@ -235,6 +251,18 @@ class _PhaseChip extends StatelessWidget {
     final (String label, Color color) = match.phase == MatchPhase.played
         ? ('انتهت ${match.scoreLabel}', kPrimary)
         : ('النتيجة لم تحدد بعد', kInkSoft);
+    return _Chip(label: label, color: color);
+  }
+}
+
+class _Chip extends StatelessWidget {
+  const _Chip({required this.label, required this.color});
+
+  final String label;
+  final Color color;
+
+  @override
+  Widget build(BuildContext context) {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
       decoration: BoxDecoration(

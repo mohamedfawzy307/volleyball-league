@@ -387,3 +387,21 @@ says what these Friday sheets are.
 
 Pages not read yet: 11-23, 11-26, 11-27, 11-28, 12-03, 12-04, 12-05, 12-07 (filenames;
 printed dates to be taken from each banner).
+
+## Postponed matches («مؤجل»)
+
+The daily sheets print «مؤجل» instead of a kick-off time and court for six matches. He asked
+for those to carry their own «مؤجل» state in the app while keeping the date and the general
+«النتيجة لم تحدد بعد» wording for anything without a result:
+
+| match | stage | date | court (from the booklet) |
+|---|---|---|---|
+| القاهرة × الأهلى | 12g | 10 Nov | الجزيرة |
+| الصيد بالقطامية × التنمية الشبابية بالجزيرة | 12g | 10 Nov | الجزيرة |
+| الجزيرة × الجيش | 12g | 10 Nov | الجزيرة |
+| العبور × دجلة شيراتون | 10b | 7 Nov | هليوبوليس الشروق |
+| هليوبوليس الشروق × دجلة التجمع | 10b | 7 Nov | هليوبوليس الشروق |
+| دي سبورتس × سيتى كلوب العبور | 10g | 7 Nov | م ش التجمع |
+
+They now carry `status: "postponed"` in the feed (`tools/set_postponed.py`). The sheet prints
+no new date for any of them, so their dates and courts stay as the tables have them.

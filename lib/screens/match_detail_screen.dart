@@ -41,6 +41,27 @@ class MatchDetailScreen extends StatelessWidget {
                       '${match.round} · ${formatDate(match.date)} · ${formatTime(match.date)}',
                       style: const TextStyle(fontSize: 12, color: kInkSoft),
                     ),
+                    if (match.isPostponed) ...<Widget>[
+                      const SizedBox(height: 8),
+                      Container(
+                        padding: const EdgeInsets.symmetric(
+                            horizontal: 10, vertical: 4),
+                        decoration: BoxDecoration(
+                          color: kAccent.withValues(alpha: 0.12),
+                          borderRadius: BorderRadius.circular(999),
+                          border: Border.all(
+                              color: kAccent.withValues(alpha: 0.40)),
+                        ),
+                        child: const Text(
+                          'مؤجل',
+                          style: TextStyle(
+                            fontSize: 11.5,
+                            fontWeight: FontWeight.w700,
+                            color: kAccent,
+                          ),
+                        ),
+                      ),
+                    ],
                     const SizedBox(height: 16),
                     Row(
                       children: <Widget>[

@@ -1954,7 +1954,7 @@
       "venue": "الجزيرة",
       "home": "t53",
       "away": "t54",
-      "status": "scheduled",
+      "status": "postponed",
       "sets": []
     },
     {
@@ -1966,7 +1966,7 @@
       "venue": "الجزيرة",
       "home": "t55",
       "away": "t56",
-      "status": "scheduled",
+      "status": "postponed",
       "sets": []
     },
     {
@@ -1978,7 +1978,7 @@
       "venue": "الجزيرة",
       "home": "t57",
       "away": "t58",
-      "status": "scheduled",
+      "status": "postponed",
       "sets": []
     },
     {
@@ -4366,7 +4366,7 @@
       "venue": "م ش التجمع",
       "home": "t118",
       "away": "t119",
-      "status": "scheduled",
+      "status": "postponed",
       "sets": []
     },
     {
@@ -6792,7 +6792,7 @@
       "venue": "هليوبوليس الشروق",
       "home": "t156",
       "away": "t157",
-      "status": "scheduled",
+      "status": "postponed",
       "sets": []
     },
     {
@@ -6804,7 +6804,7 @@
       "venue": "هليوبوليس الشروق",
       "home": "t158",
       "away": "t159",
-      "status": "scheduled",
+      "status": "postponed",
       "sets": []
     },
     {

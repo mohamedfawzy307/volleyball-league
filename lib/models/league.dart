@@ -43,11 +43,12 @@ class SetScore {
       );
 }
 
-enum MatchStatus { scheduled, played }
+enum MatchStatus { scheduled, played, postponed }
 
 /// حالة المباراة كما تظهر للمستخدم، محسوبة من التاريخ الحقيقي.
 /// upcoming: لسه جاية. ended: معادها عدّى ومفيش نتيجة مسجّلة. played: نتيجة مسجّلة.
-enum MatchPhase { upcoming, ended, played }
+/// postponed: الورقة الرسمية كاتبة «مؤجل» — المباراة مأجلة ومعاها تاريخها.
+enum MatchPhase { upcoming, ended, played, postponed }
 
 class LeagueMatch {
   LeagueMatch({
@@ -87,9 +88,14 @@ class LeagueMatch {
       status == MatchStatus.played &&
       (sets.isNotEmpty || (homeScore != null && awayScore != null));
 
-  /// الحالة المعروضة، محسوبة من الوقت الحقيقي مش من علم ثابت في الداتا.
+  /// المباراة مؤجلة؟ الورقة الرسمية كاتبة «مؤجل» بدل التوقيت والملعب.
+  bool get isPostponed => status == MatchStatus.postponed;
+
+  /// الحالة المعروضة، محسوبة من الوقت الحقيقي مش من علم ثابت في الداتا،
+  /// والتأجيل بياخد الأولوية على «معادها عدّى» لأن الورقة هي اللي قالتها.
   MatchPhase get phase {
     if (isPlayed) return MatchPhase.played;
+    if (isPostponed) return MatchPhase.postponed;
     if (date.isBefore(DateTime.now())) return MatchPhase.ended;
     return MatchPhase.upcoming;
   }
@@ -98,6 +104,11 @@ class LeagueMatch {
   /// «النتيجة لم تحدد بعد» — سواء المباراة معادها عدّى من غير نتيجة،
   /// أو لسه قادمة. المباراة نفسها ومعادها بيفضلوا ظاهرين في الحالتين.
   String get phaseLabel => isPlayed ? scoreLabel : 'النتيجة لم تحدد بعد';
+
+  /// نص الحالة للمباراة المؤجلة: التأجيل ظاهر، والقاعدة العامة للنتيجة
+  /// («النتيجة لم تحدد بعد») لسه معاه.
+  String get statusLabel =>
+      isPostponed ? 'مؤجل · النتيجة لم تحدد بعد' : phaseLabel;
 
   int get homeSets => sets.isEmpty
       ? (homeScore ?? 0)
@@ -135,7 +146,9 @@ class LeagueMatch {
         ((json['status'] as String?) ?? 'scheduled').toLowerCase();
     status = <String>{'played', 'finished', 'ended', 'done'}.contains(rawStatus)
         ? MatchStatus.played
-        : MatchStatus.scheduled;
+        : <String>{'postponed', 'مؤجل', 'deferred'}.contains(rawStatus)
+            ? MatchStatus.postponed
+            : MatchStatus.scheduled;
     final List<dynamic> rawSets = (json['sets'] as List<dynamic>?) ?? <dynamic>[];
     sets = rawSets
         .map((dynamic e) => SetScore.fromJson(e as Map<String, dynamic>))
