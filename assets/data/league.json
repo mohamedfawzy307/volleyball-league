@@ -6390,7 +6390,7 @@
    "venue": "أهلى م نصر",
    "home": "t153",
    "away": "t143",
-   "status": "scheduled",
+   "status": "played",
    "sets": []
   },
   {
@@ -6402,8 +6402,10 @@
    "venue": "أهلى م نصر",
    "home": "t152",
    "away": "t146",
-   "status": "scheduled",
-   "sets": []
+   "status": "played",
+   "sets": [],
+   "homeScore": 3,
+   "awayScore": 0
   },
   {
    "id": "m9g-30",
@@ -7986,25 +7988,8 @@
    "venue": "هليوبوليدو",
    "home": "t184",
    "away": "t187",
-   "status": "played",
-   "sets": [
-    {
-     "home": 25,
-     "away": 20
-    },
-    {
-     "home": 22,
-     "away": 25
-    },
-    {
-     "home": 25,
-     "away": 18
-    },
-    {
-     "home": 25,
-     "away": 21
-    }
-   ],
+   "status": "scheduled",
+   "sets": [],
    "group": "الدور التمهيدي — المجموعة الأولى"
   },
   {
@@ -8016,11 +8001,9 @@
    "venue": "هليوبوليدو",
    "home": "t185",
    "away": "t186",
-   "status": "played",
+   "status": "scheduled",
    "sets": [],
-   "group": "الدور التمهيدي — المجموعة الأولى",
-   "homeScore": 3,
-   "awayScore": 2
+   "group": "الدور التمهيدي — المجموعة الأولى"
   },
   {
    "id": "m13b-03",

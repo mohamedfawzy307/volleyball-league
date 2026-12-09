@@ -97,7 +97,9 @@ class LeagueMatch {
   /// نص الحالة اللي بيتعرض في الكروت: النتيجة، أو «منتهية»، أو «قادمة».
   String get phaseLabel => switch (phase) {
         MatchPhase.played => scoreLabel,
-        MatchPhase.ended => 'منتهية',
+        MatchPhase.ended => status == MatchStatus.played
+            ? 'لعبت — بدون نتيجة'
+            : 'منتهية',
         MatchPhase.upcoming => 'قادمة',
       };
 

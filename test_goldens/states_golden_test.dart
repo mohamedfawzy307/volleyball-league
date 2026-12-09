@@ -7,6 +7,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:volleyball_league/data/league_store.dart';
 import 'package:volleyball_league/screens/home_screen.dart';
 import 'package:volleyball_league/screens/matches_screen.dart';
+import 'package:volleyball_league/screens/standings_screen.dart';
 import 'package:volleyball_league/screens/teams_screen.dart';
 import 'package:volleyball_league/theme.dart';
 
@@ -51,6 +52,42 @@ Future<void> _pump(WidgetTester tester, Widget child) async {
 }
 
 void main() {
+  testWidgets('ترتيب ٩ بنات بعد النتايج الحقيقية', (WidgetTester tester) async {
+    final LeagueStore store = LeagueStore.instance;
+    await store.setSeason('s-9g');
+    final List<dynamic> played =
+        store.seasonMatches.where((m) => m.isPlayed).toList();
+    // ignore: avoid_print
+    print('9g played=${played.map((m) => '${m.id}:${m.scoreLabel}').join(", ")}');
+    await _pump(tester, const StandingsScreen());
+    await expectLater(
+      find.byType(StandingsScreen),
+      matchesGoldenFile('goldens/standings_9g.png'),
+    );
+  });
+
+  testWidgets('الرئيسية ٩ بنات: آخر النتائج الحقيقية', (WidgetTester tester) async {
+    final LeagueStore store = LeagueStore.instance;
+    await store.setSeason('s-9g');
+    await _pump(tester, const HomeScreen());
+    await expectLater(
+      find.byType(HomeScreen),
+      matchesGoldenFile('goldens/home_results_9g.png'),
+    );
+  });
+
+  testWidgets('مباريات ٩ بنات: النتايج على الكروت', (WidgetTester tester) async {
+    final LeagueStore store = LeagueStore.instance;
+    await store.setSeason('s-9g');
+    await _pump(tester, const MatchesScreen());
+    await tester.drag(find.byType(ListView), const Offset(0, -2650));
+    await tester.pump(const Duration(milliseconds: 300));
+    await expectLater(
+      find.byType(MatchesScreen),
+      matchesGoldenFile('goldens/matches_9g.png'),
+    );
+  });
+
   setUp(() async {
     await _loadFonts();
     // ignore: invalid_use_of_visible_for_testing_member
