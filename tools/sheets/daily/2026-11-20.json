@@ -1,50 +1,46 @@
 {
  "printed": "2026-11-20",
- "image": "2026-11-19_daily-d49cd81a.jpg",
+ "image": "2026-11-20_daily-49823c8d.jpg",
+ "note": "five 11 boys rows on a Friday; held out pending the user's word (see the table in the doc)",
  "rows": [
   {
    "n": 1,
-   "stage": "11g",
-   "note": "rows 1-10: براعم ١١ بنات مواليد ٢٠١٦ (row 8 ملغى) — مش في الـfeed"
-  },
-  {
-   "n": 11,
    "stage": "11b",
    "home": "هليوبوليس الشروق",
    "away": "دجلة شيراتون",
-   "time": "13:00",
+   "time": "17:00",
    "venue": "هليوبوليس الشروق ٢"
   },
   {
-   "n": 12,
+   "n": 2,
    "stage": "11b",
    "home": "دجلة التجمع",
    "away": "زهور مدينة نصر",
-   "time": "14:00",
+   "time": "17:00",
    "venue": "هليوبوليس الشروق ٢"
   },
   {
-   "n": 13,
+   "n": 3,
    "stage": "11b",
    "home": "الشمس",
    "away": "بترو جيت ب",
-   "time": "13:00",
-   "venue": "مونديال"
+   "time": "17:00",
+   "venue": "هليوبوليس الشروق ٢"
   },
   {
-   "n": 14,
+   "n": 4,
    "stage": "11b",
    "home": "الأهلى",
    "away": "دجلة المعادى",
-   "time": "14:00",
+   "time": "17:00",
    "venue": "مونديال"
   },
   {
-   "n": 15,
+   "n": 5,
    "stage": "11b",
    "home": "بترو جيت أ",
    "away": "العبور",
-   "time": "15:00",
+   "time": "17:00",
    "venue": "مونديال"
   }
  ]

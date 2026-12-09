@@ -360,6 +360,9 @@ rather than from its own fixture table. It needs the 11 girls table.
 **12 boys run on Fridays.** Three Sunday pages (8, 15 Nov and 6 Dec) print the same 12 boys
 rounds the feed carries on the Friday two days earlier. The feed keeps the booklet, as agreed.
 
+**Saturday 5 Dec — all 20 rows found.** `2026-12-04_daily-833ddb58.jpg` prints ٢٠٢٦/١٢/٠٥:
+10 boys rows 1-5 and 10 girls rows 6-20, every row on that date with the same court and slot.
+
 **Saturday 28 Nov — 20 of 24 rows found.** `2026-11-27_daily-09a70843.jpg` prints ٢٠٢٦/١١/٢٨.
 The band column at full resolution shows four bands, not three: 9 girls (rows 1-2), 9 boys
 (rows 3-4), 10 boys (rows 5-9) and 10 girls (rows 10-24).
@@ -456,5 +459,9 @@ no new date for any of them, so their dates and courts stay as the tables have t
 
 ## Tally
 
-28 of the 30 daily pages are transcribed into `tools/sheets/daily/` and checked against the
-feed with `tools/check_daily.py`. Pages still without a transcription file: 2026-11-20_daily-49823c8d.jpg، 2026-12-04_daily-833ddb58.jpg.
+29 of the 30 daily pages are transcribed into `tools/sheets/daily/` and checked against the
+feed with `tools/check_daily.py`. Pages still without a transcription file: 2026-11-19_daily-d49cd81a.jpg.
+
+What the pages show overall: the sheets confirm the loaded tables match by match for every
+stage the feed carries, apart from the date shifts and kick-off differences recorded above.
+The one structural gap is 11 girls, which has no season in the feed at all.
