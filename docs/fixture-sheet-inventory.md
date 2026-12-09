@@ -15,6 +15,11 @@ they carry is not the round currently in the feed. The missing fixtures are on d
 
 ## 12 سنة بنات — fully read (8 of 8 pages)
 
+> **CORRECTED 2026-12-09 20:50 EET.** The dates in the table below are WRONG: they were
+> read off the page filename order instead of the printed «اليوم» column. See
+> «Corrections applied 2026-12-09» at the end of this file. The rows, teams and venues
+> below are correct; only the dates are not.
+
 Every page header: «مرحلة / براعم ١٢ سنة بنات مواليد ٢٠١٥» and «الجدول بعد اعتذار نادى
 المقطم». Columns: م (row), اليوم (date, printed sideways), الفريقان, التوقيت, الملعب.
 Times print without ص/م: 5:00–8:00 are evening slots.
@@ -104,3 +109,42 @@ same club printed differently and are exact-format matches, which the policy all
    rows now find a fixture. Expect the 24 وادي دجلة النخيل rows and the 13b 30/11 unnamed
    row to stay out by decision, and the 12b 7/12 row to stay out unless a 7/12 fixture
    between زهور التجمع and هليوبوليس الشروق exists.
+
+## Corrections applied 2026-12-09 (dates re-read from the printed «اليوم» column)
+
+The earlier reading treated the «اليوم» column as one date per round. It is one date per
+page, and on the 12g set one date per 19-row block. Every date below was read off the
+sheet itself and checked against the printed weekday name.
+
+**١٢ سنة بنات (8 pages).** Not a 10–12 Dec round. The printed dates are
+٢٠٢٦/١١/١٠، ١٧، ٢٤، ٠١/١٢، ٠٨/١٢، ١٥/١٢، ٢٢/١٢، ٢٩/١٢ — eight consecutive Tuesdays,
+19 rows per date, 8 `by` rows, 152 fixtures. The feed already held exactly those 152
+pairs; every one of them was stamped 2026-12-08. Rewritten from `tools/sheets/g12_rows.py`
+(152 matched, 133 dates changed, pairs identical in both directions, no duplicates).
+
+**١١ سنة بنين (3 pages).** Not one date either: the 42 fixtures run on Thursdays
+١٢/١١، ١٩/١١، ٢٦/١١، ٠٣/١٢، ١٠/١٢، ١٧/١٢، ٢٤/١٢ (6 per date). The feed had all 42 on
+2026-12-06. Rewritten from `tools/sheets/g11b_rows.py` (42/42 matched, 42 changed). These
+pages are headed «جدول المباريات (معدل)», i.e. the amended version.
+
+**١٠ سنة بنات (8 pages, 120 rows).** Printed dates are Saturdays
+٢٠٢٦/١١/٠٧، ١٤/١١، ٢١/١١، ٢٨/١١، ٠٥/١٢، ١٢/١٢، ١٩/١٢، ٢٦/١٢ — 15 rows per page. The feed
+had all 120 on 2026-12-06. All 120 rows were read page by page and compared with the feed
+in row order: pairs, courts and kick-off slots are identical, so only the date was wrong.
+Dates rewritten by row (rows 1–15 → 7 Nov, 16–30 → 14 Nov, 31–45 → 21 Nov, 46–60 → 28 Nov,
+61–75 → 5 Dec, 76–90 → 12 Dec, 91–105 → 19 Dec, 106–120 → 26 Dec). Pages are headed
+«جدول مباريات (معدل)» — this is the amended 10g table.
+
+What this changes in the app: 12g, 11b and 10g were each showing a whole season's group
+schedule on a single day, so every one of those matches read as "past" with no result.
+They now sit on their real dates.
+
+Still to do: ١٣ سنة بنات (10-page preliminary table, 8 groups, 52 teams, starts 4 Nov) and
+the 30 daily sheets, which are the only source for the middle rounds of these four stages.
+
+### Method note
+
+`tools/fix_round_dates.py <t-id> <rows-module>` matches sheet rows to existing fixtures by
+competition + unordered team pair, rewrites date/time/venue and prints anything it cannot
+match. Rows modules live in `tools/sheets/`. Use it whenever the pairs are already in the
+feed; use `tools/add_round.py` to add fixtures the feed does not have.

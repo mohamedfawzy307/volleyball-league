@@ -78,7 +78,7 @@ class MatchDetailScreen extends StatelessWidget {
                       )
                     else
                       const Text(
-                        'لم تُسجَّل النتيجة بعد',
+                        'النتيجة لم تحدد بعد',
                         style: TextStyle(fontSize: 13, color: kInkSoft),
                       ),
                     const SizedBox(height: 10),

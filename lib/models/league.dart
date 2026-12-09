@@ -94,14 +94,10 @@ class LeagueMatch {
     return MatchPhase.upcoming;
   }
 
-  /// نص الحالة اللي بيتعرض في الكروت: النتيجة، أو «منتهية»، أو «قادمة».
-  String get phaseLabel => switch (phase) {
-        MatchPhase.played => scoreLabel,
-        MatchPhase.ended => status == MatchStatus.played
-            ? 'لعبت — بدون نتيجة'
-            : 'منتهية',
-        MatchPhase.upcoming => 'قادمة',
-      };
+  /// نص الحالة اللي بيتعرض في الكروت: النتيجة لو موجودة، وغير كده
+  /// «النتيجة لم تحدد بعد» — سواء المباراة معادها عدّى من غير نتيجة،
+  /// أو لسه قادمة. المباراة نفسها ومعادها بيفضلوا ظاهرين في الحالتين.
+  String get phaseLabel => isPlayed ? scoreLabel : 'النتيجة لم تحدد بعد';
 
   int get homeSets => sets.isEmpty
       ? (homeScore ?? 0)
@@ -124,7 +120,8 @@ class LeagueMatch {
   }
 
   /// النتيجة كما تُعرض في الجدول، مثال: ٣ - ١
-  String get scoreLabel => isPlayed ? '$homeSets - $awaySets' : 'لم تُلعب';
+  String get scoreLabel =>
+      isPlayed ? '$homeSets - $awaySets' : 'النتيجة لم تحدد بعد';
 
   Map<String, dynamic> resultJson() => {
         'status': status.name,

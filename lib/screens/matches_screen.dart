@@ -163,9 +163,13 @@ class _MatchCard extends StatelessWidget {
                   padding: EdgeInsets.only(left: 6),
                   child: Icon(Icons.play_circle_fill, size: 15, color: kAccent),
                 ),
-              Text(
-                match.venue,
-                style: const TextStyle(fontSize: 11.5, color: kInkSoft),
+              Flexible(
+                child: Text(
+                  match.venue,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: const TextStyle(fontSize: 11.5, color: kInkSoft),
+                ),
               ),
             ],
           ),
@@ -212,7 +216,9 @@ class _MatchCard extends StatelessWidget {
   }
 }
 
-/// شريحة حالة المباراة: النتيجة لو فيه نتيجة، «منتهية» لو معادها عدّى، «قادمة» غير كده.
+/// شريحة حالة المباراة: «انتهت + النتيجة» لو فيه نتيجة حقيقية،
+/// وغير كده «النتيجة لم تحدد بعد» — للمباريات اللي معادها عدّى من غير
+/// نتيجة واللي لسه هتلعب، من غير ما نلمس المعاد أو نخفي المباراة.
 class _PhaseChip extends StatelessWidget {
   const _PhaseChip({required this.match});
 
@@ -220,11 +226,9 @@ class _PhaseChip extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final (String label, Color color) = switch (match.phase) {
-      MatchPhase.played => ('انتهت ${match.scoreLabel}', kPrimary),
-      MatchPhase.ended => ('منتهية', kInkSoft),
-      MatchPhase.upcoming => ('قادمة', kAccent),
-    };
+    final (String label, Color color) = match.phase == MatchPhase.played
+        ? ('انتهت ${match.scoreLabel}', kPrimary)
+        : ('النتيجة لم تحدد بعد', kInkSoft);
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
       decoration: BoxDecoration(
