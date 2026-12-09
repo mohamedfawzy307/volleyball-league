@@ -1,10 +1,13 @@
 import 'dart:convert';
 
 import 'package:flutter/foundation.dart';
+import 'package:flutter/services.dart';
+import 'package:http/http.dart' as http;
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../models/league.dart';
 import 'league_data.dart' as data;
+import 'league_json.dart';
 
 /// مخزن بيانات الدوري: بيانات البداية + أي تعديلات يحفظها المستخدم على الجهاز.
 class LeagueStore extends ChangeNotifier {
@@ -16,17 +19,21 @@ class LeagueStore extends ChangeNotifier {
   static const String _videosKey = 'vl.videos.v1';
   static const String _seasonKey = 'vl.season.v1';
 
-  final List<Season> seasons = data.seasons;
-  final List<Team> teams = data.teams;
-  final List<Tournament> tournaments = data.tournaments;
+  final List<Season> seasons = <Season>[];
+  final List<Team> teams = <Team>[];
+  final List<Tournament> tournaments = <Tournament>[];
 
   List<LeagueMatch> matches = <LeagueMatch>[];
   List<LeagueVideo> videos = <LeagueVideo>[];
-  String selectedSeasonId = data.currentSeasonId;
+  String selectedSeasonId = '';
   bool loaded = false;
 
+  /// هل البيانات جت من الـJSON البعيد ولا من النسخة المدمجة.
+  bool feedFromRemote = false;
+  String? feedUpdated;
+
   Future<void> load() async {
-    matches = data.buildMatches();
+    await _loadFeed();
     videos = <LeagueVideo>[];
     try {
       final SharedPreferences prefs = await SharedPreferences.getInstance();
@@ -55,8 +62,52 @@ class LeagueStore extends ChangeNotifier {
     } catch (_) {
       // التخزين المحلي غير متاح: يعمل التطبيق ببيانات البداية فقط.
     }
+    if (selectedSeasonId.isEmpty && seasons.isNotEmpty) {
+      selectedSeasonId = seasons.first.id;
+    }
     loaded = true;
     notifyListeners();
+  }
+
+  /// تحميل الجداول: النسخة المدمجة أولًا (بتشتغل أوفلاين)، وبعدين نحاول
+  /// نجيب الأحدث من الـfeed البعيد.
+  Future<void> _loadFeed() async {
+    Map<String, dynamic>? raw;
+    feedFromRemote = false;
+    try {
+      final String bundled = await rootBundle.loadString(data.bundledFeedAsset);
+      final Object? parsed = jsonDecode(bundled);
+      if (parsed is Map<String, dynamic>) raw = parsed;
+    } catch (_) {}
+    try {
+      final http.Response response = await http
+          .get(Uri.parse(data.feedUrl))
+          .timeout(const Duration(seconds: 8));
+      if (response.statusCode == 200) {
+        final Object? remote = jsonDecode(utf8.decode(response.bodyBytes));
+        if (remote is Map<String, dynamic> && remote['matches'] is List) {
+          raw = remote;
+          feedFromRemote = true;
+        }
+      }
+    } catch (_) {
+      // مفيش نت: نكمل بالنسخة المدمجة.
+    }
+    if (raw == null) return;
+    try {
+      final LeagueFeed feed = LeagueFeed.fromJson(raw);
+      seasons
+        ..clear()
+        ..addAll(feed.seasons);
+      teams
+        ..clear()
+        ..addAll(feed.teams);
+      tournaments
+        ..clear()
+        ..addAll(feed.tournaments);
+      matches = feed.matches;
+      feedUpdated = feed.updated;
+    } catch (_) {}
   }
 
   Team teamById(String id) {
@@ -190,13 +241,13 @@ class LeagueStore extends ChangeNotifier {
   }
 
   Future<void> resetAll() async {
-    matches = data.buildMatches();
+    await _loadFeed();
     videos = <LeagueVideo>[];
-    selectedSeasonId = data.currentSeasonId;
+    if (seasons.isNotEmpty) selectedSeasonId = seasons.first.id;
     notifyListeners();
     await _persistMatches();
     await _persistVideos();
-    await _write(_seasonKey, data.currentSeasonId);
+    await _write(_seasonKey, selectedSeasonId);
   }
 
   Future<void> _persistMatches() async {
