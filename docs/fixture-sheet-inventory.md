@@ -320,6 +320,14 @@ The 18 Nov page carries groups 2-8 only, so group 1's round 3 is not on it: it w
 on **Sunday 22 Nov**, not Wednesday 18 Nov. The feed keeps the booklet's 18 Nov. Another
 one-day-plus shift, same class as the 12g 1-2 Dec case; recorded, not changed.
 
+**Tuesday 8 Dec — all 19 rows found.** `2026-12-07_daily-a1cfbd9e.jpg` prints ٢٠٢٦/١٢/٠٨,
+band «أشبال ١٢ بنات مواليد ٢٠١٥». Every row matches an existing 12g fixture on 8 Dec. Six rows
+differ on start time only (sheet first, feed second), feed keeps the booklet:
+التنمية الشبابية بالتجمع × الغابة 17:00 / 18:00؛ دجلة التجمع × الصيد بالقطامية 18:30 / 19:30؛
+العبور أ × التنمية الشبابية بالجزيرة 17:00 / 18:30؛ الأهلى × الشمس 18:30 / 17:00؛
+السكة الحديد × هليوبوليس الشروق ب 17:00 / 18:30؛ المقاولون × جرين هيلز 18:30 / 17:00.
+The time cells of rows 3, 4, 11 and 12 are printed on a yellow background on the sheet.
+
 **Tuesday 24 Nov — all 18 rows found.** `2026-11-23_daily-29c4a0fd.jpg` prints ٢٠٢٦/١١/٢٤,
 band «أشبال ١٢ بنات مواليد ٢٠١٥». Every one of the 18 rows matches an existing 12g fixture on
 24 Nov. Four rows disagree with the feed on time or court; the feed keeps the booklet and the
