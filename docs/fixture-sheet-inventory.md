@@ -320,6 +320,20 @@ The 18 Nov page carries groups 2-8 only, so group 1's round 3 is not on it: it w
 on **Sunday 22 Nov**, not Wednesday 18 Nov. The feed keeps the booklet's 18 Nov. Another
 one-day-plus shift, same class as the 12g 1-2 Dec case; recorded, not changed.
 
+**Tuesday 24 Nov — all 18 rows found.** `2026-11-23_daily-29c4a0fd.jpg` prints ٢٠٢٦/١١/٢٤,
+band «أشبال ١٢ بنات مواليد ٢٠١٥». Every one of the 18 rows matches an existing 12g fixture on
+24 Nov. Four rows disagree with the feed on time or court; the feed keeps the booklet and the
+differences are recorded here:
+
+| match | sheet | feed |
+|---|---|---|
+| المقاولون × دي سبورتس | 18:00 هليوبوليس الشروق ٢ | 18:30 هليوبوليس الشروق ٢ |
+| هليوبوليس الشروق أ × الشمس | 19:30 هليوبوليس الشروق ٢ | 20:00 هليوبوليس الشروق ٢ |
+| الأهلى × العبور أ | 18:00 هليوبوليس الشروق ١ | 20:00 أهلى م نصر |
+| القاهرة × التنمية الشبابية بالجزيرة | 17:00 الطيران | 17:00 أهلى م نصر |
+| هليوبوليدو × الصيد بالقطامية | 18:30 الطيران | 18:30 أهلى م نصر |
+| الطيران × المعادى | 20:00 الطيران | 17:00 هليوبوليس الشروق ٢ |
+
 **Sunday 29 Nov — loaded (9 fixtures).** `2026-11-28_daily-0abe4449.jpg` prints ٢٠٢٦/١١/٢٩,
 bands «براعم ١٢ بنين مواليد ٢٠١٥» (rows 1-8, out of scope) and «براعم ١٢ بنات مواليد ٢٠١٥»
 (rows 9-19). The 12g part carries nine matches in four printed groups, and **none of the nine
