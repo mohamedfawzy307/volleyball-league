@@ -257,6 +257,32 @@ One time difference worth noting: 12g 10/11 دجلة المعادى × حلوا�
 sheet and sits at 17:00 in the feed (amended table). The amended table wins; the day sheet
 is the earlier version.
 
-Pages not read yet: 11-14, 11-16, 11-17, 11-18, 11-19, 11-20, 11-21, 11-23, 11-24, 11-25,
-11-26, 11-27, 11-28, 11-30, 12-01, 12-02, 12-03, 12-04, 12-05, 12-07, 12-08 (filenames;
-printed dates to be taken from each banner).
+Pages read since (all confirmed, nothing added):
+
+| file | printed | bands | result |
+|---|---|---|---|
+| 2026-11-13 | 2026-11-14 | 10 boys (2) + 10g (15) | 17/17 found |
+| 2026-11-16 | 2026-11-17 | 12g (19) | 19/19 found |
+| 2026-11-17 | 2026-11-18 | 13g groups 2-8 (21) | 21/21 found |
+| 2026-11-24 | 2026-11-25 | 13g groups 5-8 (12) | 12/12 found |
+| 2026-11-30 | 2026-12-01 | 12g (16) | 16/16 found |
+| 2026-12-01 | 2026-12-02 | 3 unlabelled rows + 13g (24) | 13g 24/24 found |
+| 2026-12-08 | 2026-12-09 | 13g, all 8 groups (24) | 24/24 found, every time and court identical |
+
+The 9 Dec page confirms the 24 fixtures that were already in the feed before this load, pair
+for pair, court for court, including «صالة الأهلى» for group 6 — so that round needed no
+correction.
+
+**13g round 3 and 5 times.** The 18 Nov and 2 Dec day sheets print group 3 and group 7 at
+٥:٣٠ / ٧:٠٠ / ٨:٣٠ (17:30 / 19:00 / 20:30) while the preliminary booklet prints
+٥:٠٠ / ٦:٣٠ / ٨:٠٠ for the same blocks. The feed keeps the booklet's times. One of the two
+is the true kick-off and only the region can say which.
+
+**12g, 1-2 Dec.** The 1 Dec sheet lists 16 of the round's rows; the three at court القاهرة
+(الجزيرة × القطامية بترو سبورت، التنمية الشبابية بالتجمع × التنمية الشبابية بالجزيرة، القاهرة
+× الغابة) are printed on the **2 Dec** sheet instead, at the same court and the same slots.
+The feed has all of them on 1 Dec from the amended table, so nothing was added: this is a
+one-day shift, not a missing fixture.
+
+Pages not read yet: 11-19, 11-20, 11-21, 11-23, 11-26, 11-27, 11-28, 12-03, 12-04, 12-05,
+12-07 (filenames; printed dates to be taken from each banner).
