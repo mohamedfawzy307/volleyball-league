@@ -11,6 +11,7 @@ const Color kCard = Color(0xFFFFFFFF);
 const Color kLine = Color(0xFFE6E0D5);
 const Color kWin = Color(0xFF2E7D32);
 const Color kLoss = Color(0xFFC0392B);
+const Color kDanger = Color(0xFFB3261E);
 
 ThemeData buildTheme() {
   final ColorScheme scheme = ColorScheme.fromSeed(

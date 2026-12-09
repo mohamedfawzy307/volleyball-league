@@ -43,12 +43,13 @@ class SetScore {
       );
 }
 
-enum MatchStatus { scheduled, played, postponed }
+enum MatchStatus { scheduled, played, postponed, cancelled }
 
 /// حالة المباراة كما تظهر للمستخدم، محسوبة من التاريخ الحقيقي.
 /// upcoming: لسه جاية. ended: معادها عدّى ومفيش نتيجة مسجّلة. played: نتيجة مسجّلة.
 /// postponed: الورقة الرسمية كاتبة «مؤجل» — المباراة مأجلة ومعاها تاريخها.
-enum MatchPhase { upcoming, ended, played, postponed }
+/// cancelled: الورقة كاتبة «ملغى» — المباراة اتلغت، مفيش توقيت ولا ملعب مطبوعين.
+enum MatchPhase { upcoming, ended, played, postponed, cancelled }
 
 class LeagueMatch {
   LeagueMatch({
@@ -91,10 +92,15 @@ class LeagueMatch {
   /// المباراة مؤجلة؟ الورقة الرسمية كاتبة «مؤجل» بدل التوقيت والملعب.
   bool get isPostponed => status == MatchStatus.postponed;
 
+  /// المباراة ملغاة؟ الورقة الرسمية كاتبة «ملغى».
+  bool get isCancelled => status == MatchStatus.cancelled;
+
   /// الحالة المعروضة، محسوبة من الوقت الحقيقي مش من علم ثابت في الداتا،
-  /// والتأجيل بياخد الأولوية على «معادها عدّى» لأن الورقة هي اللي قالتها.
+  /// والتأجيل والإلغاء بياخدوا الأولوية على «معادها عدّى» لأن الورقة هي اللي
+  /// قالتها.
   MatchPhase get phase {
     if (isPlayed) return MatchPhase.played;
+    if (isCancelled) return MatchPhase.cancelled;
     if (isPostponed) return MatchPhase.postponed;
     if (date.isBefore(DateTime.now())) return MatchPhase.ended;
     return MatchPhase.upcoming;
@@ -105,10 +111,13 @@ class LeagueMatch {
   /// أو لسه قادمة. المباراة نفسها ومعادها بيفضلوا ظاهرين في الحالتين.
   String get phaseLabel => isPlayed ? scoreLabel : 'النتيجة لم تحدد بعد';
 
-  /// نص الحالة للمباراة المؤجلة: التأجيل ظاهر، والقاعدة العامة للنتيجة
-  /// («النتيجة لم تحدد بعد») لسه معاه.
-  String get statusLabel =>
-      isPostponed ? 'مؤجل · النتيجة لم تحدد بعد' : phaseLabel;
+  /// نص الحالة للمباراة المؤجلة أو الملغاة: الحالة ظاهرة، والقاعدة العامة
+  /// للنتيجة («النتيجة لم تحدد بعد») لسه معاها.
+  String get statusLabel {
+    if (isPostponed) return 'مؤجل · النتيجة لم تحدد بعد';
+    if (isCancelled) return 'ملغى · النتيجة لم تحدد بعد';
+    return phaseLabel;
+  }
 
   int get homeSets => sets.isEmpty
       ? (homeScore ?? 0)
@@ -148,7 +157,10 @@ class LeagueMatch {
         ? MatchStatus.played
         : <String>{'postponed', 'مؤجل', 'deferred'}.contains(rawStatus)
             ? MatchStatus.postponed
-            : MatchStatus.scheduled;
+            : <String>{'cancelled', 'canceled', 'ملغى', 'ملغي', 'الغى'}
+                    .contains(rawStatus)
+                ? MatchStatus.cancelled
+                : MatchStatus.scheduled;
     final List<dynamic> rawSets = (json['sets'] as List<dynamic>?) ?? <dynamic>[];
     sets = rawSets
         .map((dynamic e) => SetScore.fromJson(e as Map<String, dynamic>))

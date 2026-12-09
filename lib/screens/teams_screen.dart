@@ -281,6 +281,7 @@ class _SeasonBlock extends StatelessWidget {
                           MatchPhase.played => kPrimary,
                           MatchPhase.ended => kInkSoft,
                           MatchPhase.postponed => kAccent,
+                          MatchPhase.cancelled => kDanger,
                           MatchPhase.upcoming => kAccent,
                         },
                       ),

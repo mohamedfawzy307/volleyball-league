@@ -28,7 +28,9 @@ class _MatchesScreenState extends State<MatchesScreen> {
           .toList(),
       2 => all
           .where((LeagueMatch m) =>
-              m.phase == MatchPhase.played || m.phase == MatchPhase.ended)
+              m.phase == MatchPhase.played ||
+              m.phase == MatchPhase.ended ||
+              m.phase == MatchPhase.cancelled)
           .toList(),
       _ => all,
     };
@@ -160,7 +162,10 @@ class _MatchCard extends StatelessWidget {
             children: <Widget>[
               Expanded(
                 child: Text(
-                  '${formatDate(match.date)} · ${formatTime(match.date)}',
+                  // المباراة الملغاة مالهاش توقيت مطبوع، فبنعرض التاريخ بس.
+                  match.isCancelled
+                      ? formatDate(match.date)
+                      : '${formatDate(match.date)} · ${formatTime(match.date)}',
                   overflow: TextOverflow.ellipsis,
                   style: const TextStyle(fontSize: 11.5, color: kInkSoft),
                 ),
@@ -168,6 +173,10 @@ class _MatchCard extends StatelessWidget {
               const SizedBox(width: 6),
               if (match.isPostponed) ...<Widget>[
                 const _Chip(label: 'مؤجل', color: kAccent),
+                const SizedBox(width: 4),
+              ],
+              if (match.isCancelled) ...<Widget>[
+                const _Chip(label: 'ملغى', color: kDanger),
                 const SizedBox(width: 4),
               ],
               _PhaseChip(match: match),
@@ -217,19 +226,22 @@ class _MatchCard extends StatelessWidget {
             ],
           ),
           // الملعب في سطر لوحده: اسم الملعب بيتعرض كامل ومش بيتقصّر بـ«...».
-          const SizedBox(height: 8),
-          Row(
-            children: <Widget>[
-              const Icon(Icons.place_outlined, size: 13, color: kInkSoft),
-              const SizedBox(width: 4),
-              Expanded(
-                child: Text(
-                  match.venue,
-                  style: const TextStyle(fontSize: 11.5, color: kInkSoft),
+          // المباراة الملغاة مالهاش ملعب مطبوع، فالسطر بيتخفي بدل ما يبان فاضي.
+          if (match.venue.isNotEmpty) ...<Widget>[
+            const SizedBox(height: 8),
+            Row(
+              children: <Widget>[
+                const Icon(Icons.place_outlined, size: 13, color: kInkSoft),
+                const SizedBox(width: 4),
+                Expanded(
+                  child: Text(
+                    match.venue,
+                    style: const TextStyle(fontSize: 11.5, color: kInkSoft),
+                  ),
                 ),
-              ),
-            ],
-          ),
+              ],
+            ),
+          ],
         ],
       ),
     );

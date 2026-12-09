@@ -86,4 +86,33 @@ void main() {
       matchesGoldenFile('goldens/match_detail_postponed.png'),
     );
   });
+
+  testWidgets('١٠ بنات: كارت «ملغى» على شاشة المباريات', (WidgetTester tester) async {
+    final LeagueStore store = LeagueStore.instance;
+    await store.setSeason('s-10g');
+    await _pump(tester, const MatchesScreen());
+    await tester.scrollUntilVisible(
+      find.text('ملغى'),
+      200,
+      scrollable: find.byType(Scrollable).first,
+    );
+    await tester.pump(const Duration(milliseconds: 300));
+    await expectLater(
+      find.byType(MatchesScreen),
+      matchesGoldenFile('goldens/matches_10g_cancelled.png'),
+    );
+  });
+
+  testWidgets('تفاصيل مباراة ملغاة', (WidgetTester tester) async {
+    final LeagueStore store = LeagueStore.instance;
+    await store.setSeason('s-10g');
+    await _pump(
+      tester,
+      const MatchDetailScreen(matchId: 'm-20261120-10g-c01'),
+    );
+    await expectLater(
+      find.byType(MatchDetailScreen),
+      matchesGoldenFile('goldens/match_detail_cancelled.png'),
+    );
+  });
 }

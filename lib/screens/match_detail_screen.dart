@@ -38,7 +38,9 @@ class MatchDetailScreen extends StatelessWidget {
                 child: Column(
                   children: <Widget>[
                     Text(
-                      '${match.round} · ${formatDate(match.date)} · ${formatTime(match.date)}',
+                      match.isCancelled
+                          ? '${match.round} · ${formatDate(match.date)}'
+                          : '${match.round} · ${formatDate(match.date)} · ${formatTime(match.date)}',
                       style: const TextStyle(fontSize: 12, color: kInkSoft),
                     ),
                     if (match.isPostponed) ...<Widget>[
@@ -58,6 +60,27 @@ class MatchDetailScreen extends StatelessWidget {
                             fontSize: 11.5,
                             fontWeight: FontWeight.w700,
                             color: kAccent,
+                          ),
+                        ),
+                      ),
+                    ],
+                    if (match.isCancelled) ...<Widget>[
+                      const SizedBox(height: 8),
+                      Container(
+                        padding: const EdgeInsets.symmetric(
+                            horizontal: 10, vertical: 4),
+                        decoration: BoxDecoration(
+                          color: kDanger.withValues(alpha: 0.12),
+                          borderRadius: BorderRadius.circular(999),
+                          border: Border.all(
+                              color: kDanger.withValues(alpha: 0.40)),
+                        ),
+                        child: const Text(
+                          'ملغى',
+                          style: TextStyle(
+                            fontSize: 11.5,
+                            fontWeight: FontWeight.w700,
+                            color: kDanger,
                           ),
                         ),
                       ),
@@ -102,11 +125,13 @@ class MatchDetailScreen extends StatelessWidget {
                         'النتيجة لم تحدد بعد',
                         style: TextStyle(fontSize: 13, color: kInkSoft),
                       ),
-                    const SizedBox(height: 10),
-                    Text(
-                      match.venue,
-                      style: const TextStyle(fontSize: 12, color: kInkSoft),
-                    ),
+                    if (match.venue.isNotEmpty) ...<Widget>[
+                      const SizedBox(height: 10),
+                      Text(
+                        match.venue,
+                        style: const TextStyle(fontSize: 12, color: kInkSoft),
+                      ),
+                    ],
                   ],
                 ),
               ),

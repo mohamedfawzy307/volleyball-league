@@ -350,6 +350,20 @@ The time cells of rows 3, 4, 11 and 12 are printed on a yellow background on the
 - 3 Dec (file 12-02): 11 boys all 6 rows found. The fourteen rows above them are 11 girls
   again, same band.
 
+**11 girls settled: it is the 2016 girls, i.e. the 10 girls stage.** He answered «١١ بنات هي
+هي ٢٠١٦ بنات». The sheets put 10 girls at «مواليد ٢٠١٦/٢٠١٧» and the 12 girls header at
+«مواليد ٢٠١٥», so the 2016 cohort is `s-10g` (براعم ١٠ سنوات بنات) and no other stage claims
+it. The data agrees: nine of the pairs printed in the 11 girls band already sit in `s-10g` on
+other dates (e.g. دجلة شيراتون × القطامية بترو سبورت, 7 Nov), so it is the same competition,
+not a new one.
+
+Loaded with `tools/load_2016girls.py`: the 40 girls rows from the 19, 26 Nov and 3 Dec pages.
+Thirty-one are new fixtures, added with the printed date, court and time as
+`m-20261119-10g-gNN` and so on. The other nine already exist in `s-10g` on another date; the
+feed keeps the booklet, so they were left alone. Seven clubs in those rows were not in the
+10 girls roster and were added with their printed names: الشمس، الغابة، المعادى، ايرو سبورت،
+بلاتينيوم، طيران التجمع، مصر للبترول. The stage is now 152 matches and 37 teams.
+
 **11 girls is a competition the feed does not carry at all.** The band reads «براعم ١١ بنات
 مواليد ٢٠١٦» on both the 19 and the 26 Nov pages, and none of those pairs exists in any of the
 nine seasons in `data/league.json`. The nine seasons are 9 boys and girls, 10 boys and girls,
@@ -469,6 +483,13 @@ for those to carry their own «مؤجل» state in the app while keeping the dat
 They now carry `status: "postponed"` in the feed (`tools/set_postponed.py`). The sheet prints
 no new date for any of them, so their dates and courts stay as the tables have them.
 
+
+## Cancelled matches («ملغى»)
+
+One row is printed cancelled rather than postponed: دجلة المعادى × جرين هيلز, 20 Nov, with
+«لا الغي» in the court column and no kick-off time. It now carries `status: "cancelled"`
+(`tools/set_cancelled.py`), shows a red «ملغى» chip beside «النتيجة لم تحدد بعد», and prints
+only its date, because the sheet prints no time and no court for it.
 
 ## Tally
 
