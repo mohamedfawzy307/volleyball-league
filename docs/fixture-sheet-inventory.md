@@ -303,5 +303,16 @@ table never carried, or a different competition printed on the same letterhead. 
 out rather than guessed; it needs the region's word, or a later sheet that lists the same
 five again.
 
-Pages not read yet: 11-21, 11-23, 11-26, 11-27, 11-28, 12-03, 12-04, 12-05, 12-07
-(filenames; printed dates to be taken from each banner).
+**Second open question — Sunday 22 Nov.** `2026-11-21_daily-43733046.jpg` prints ٢٠٢٦/١١/٢٢
+and carries three bands: eight rows at العبور ٢ / زهور مدينة نصر / م ش التجمع, seven rows
+with groups الأولى/الثانية/الرابعة at صالة الأهلى / النصر / العبور (one of them names «الشرطة»,
+which is not a 12g team), and three rows of 13 boys.
+
+The eight rows match **no** 12 boys fixture on 22 Nov, and the seven match **no** 12 girls
+fixture on 22 Nov. So either the band is an age group the feed does not carry under that
+name, or the date is not 22 Nov. The band was read as «١٢ سنة» and that reading is not
+trustworthy at this size; it needs a zoomed re-read of the المرحلة column before anything
+is loaded. Nothing was added.
+
+Pages not read yet: 11-23, 11-26, 11-27, 11-28, 12-03, 12-04, 12-05, 12-07 (filenames;
+printed dates to be taken from each banner).

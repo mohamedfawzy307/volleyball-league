@@ -49,7 +49,7 @@ def main():
         print('PAGE %s  (image %s)' % (date, page.get('image', '?')))
         for row in page['rows']:
             st = row['stage']
-            if st not in SCOPE:
+            if 'home' not in row or st not in SCOPE:
                 print('  SKIP %-2s %s' % (st, row.get('note', '')))
                 continue
             sid = SCOPE[st]
