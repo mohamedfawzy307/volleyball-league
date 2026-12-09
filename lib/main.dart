@@ -39,7 +39,7 @@ class _VolleyballLeagueAppState extends State<VolleyballLeagueApp> {
             GlobalMaterialLocalizations.delegate,
             GlobalWidgetsLocalizations.delegate,
           ],
-          home: const AppShell(),
+          home: AppShell(),
         );
       },
     );

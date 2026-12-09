@@ -86,8 +86,13 @@ class LeagueStore extends ChangeNotifier {
       if (response.statusCode == 200) {
         final Object? remote = jsonDecode(utf8.decode(response.bodyBytes));
         if (remote is Map<String, dynamic> && remote['matches'] is List) {
-          raw = remote;
-          feedFromRemote = true;
+          final LeagueFeed parsed = LeagueFeed.fromJson(remote);
+          // الملف البعيد مايصفّرش التطبيق: لازم يكون فيه مباريات ومواسم.
+          if (parsed.matches.isNotEmpty && parsed.seasons.isNotEmpty) {
+            _applyFeed(parsed);
+            feedFromRemote = true;
+            return;
+          }
         }
       }
     } catch (_) {
@@ -95,19 +100,22 @@ class LeagueStore extends ChangeNotifier {
     }
     if (raw == null) return;
     try {
-      final LeagueFeed feed = LeagueFeed.fromJson(raw);
-      seasons
-        ..clear()
-        ..addAll(feed.seasons);
-      teams
-        ..clear()
-        ..addAll(feed.teams);
-      tournaments
-        ..clear()
-        ..addAll(feed.tournaments);
-      matches = feed.matches;
-      feedUpdated = feed.updated;
+      _applyFeed(LeagueFeed.fromJson(raw));
     } catch (_) {}
+  }
+
+  void _applyFeed(LeagueFeed feed) {
+    seasons
+      ..clear()
+      ..addAll(feed.seasons);
+    teams
+      ..clear()
+      ..addAll(feed.teams);
+    tournaments
+      ..clear()
+      ..addAll(feed.tournaments);
+    matches = feed.matches;
+    feedUpdated = feed.updated;
   }
 
   Team teamById(String id) {
@@ -121,7 +129,9 @@ class LeagueStore extends ChangeNotifier {
     for (final Season season in seasons) {
       if (season.id == selectedSeasonId) return season;
     }
-    return seasons.first;
+    if (seasons.isNotEmpty) return seasons.first;
+    // البيانات لسه بتحمّل: مفيش مواسم لسه، و`seasons.first` هنا بتضرب.
+    return const Season(id: '', name: '—', year: 2026);
   }
 
   List<LeagueMatch> get seasonMatches {

@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../data/league_store.dart';
 import '../theme.dart';
 import 'home_screen.dart';
 import 'matches_screen.dart';
@@ -17,20 +18,25 @@ class AppShell extends StatefulWidget {
 class _AppShellState extends State<AppShell> {
   int _index = 0;
 
-  static const List<Widget> _screens = <Widget>[
-    HomeScreen(),
-    MatchesScreen(),
-    StandingsScreen(),
-    TeamsScreen(),
-    VideosScreen(),
-  ];
+  // مش const: الشاشات لازم تتبني من جديد لما بيانات الـfeed توصل.
+  List<Widget> get _screens => <Widget>[
+        HomeScreen(),
+        MatchesScreen(),
+        StandingsScreen(),
+        TeamsScreen(),
+        VideosScreen(),
+      ];
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       body: SafeArea(
         bottom: false,
-        child: IndexedStack(index: _index, children: _screens),
+        child: AnimatedBuilder(
+          animation: LeagueStore.instance,
+          builder: (BuildContext context, Widget? child) =>
+              IndexedStack(index: _index, children: _screens),
+        ),
       ),
       bottomNavigationBar: NavigationBar(
         selectedIndex: _index,
