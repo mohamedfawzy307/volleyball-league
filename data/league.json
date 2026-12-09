@@ -33,6 +33,11 @@
    "id": "s-9g",
    "name": "براعم ٩ سنوات بنات",
    "year": 2026
+  },
+  {
+   "id": "s-10b",
+   "name": "براعم ١٠ سنوات بنين",
+   "year": 2026
   }
  ],
  "teams": [
@@ -965,6 +970,66 @@
    "name": "هليوبوليس الشروق أ",
    "shortName": "هليوبوليس الشروق أ",
    "color": 4293880832
+  },
+  {
+   "id": "t156",
+   "name": "العبور",
+   "shortName": "العبور",
+   "color": 4291176488
+  },
+  {
+   "id": "t157",
+   "name": "دجلة شيراتون",
+   "shortName": "دجلة شيراتون",
+   "color": 4280171146
+  },
+  {
+   "id": "t158",
+   "name": "هليوبوليس الشروق",
+   "shortName": "هليوبوليس الشروق",
+   "color": 4281236786
+  },
+  {
+   "id": "t159",
+   "name": "دجلة التجمع",
+   "shortName": "دجلة التجمع",
+   "color": 4293880832
+  },
+  {
+   "id": "t160",
+   "name": "الأهلى",
+   "shortName": "الأهلى",
+   "color": 4285143962
+  },
+  {
+   "id": "t161",
+   "name": "هليوبوليدو",
+   "shortName": "هليوبوليدو",
+   "color": 4278223759
+  },
+  {
+   "id": "t162",
+   "name": "دجلة المعادى",
+   "shortName": "دجلة المعادى",
+   "color": 4281812815
+  },
+  {
+   "id": "t163",
+   "name": "بترو جيت",
+   "shortName": "بترو جيت",
+   "color": 4288576524
+  },
+  {
+   "id": "t164",
+   "name": "الشمس",
+   "shortName": "الشمس",
+   "color": 4287505578
+  },
+  {
+   "id": "t165",
+   "name": "زهور مدينة نصر",
+   "shortName": "زهور مدينة نصر",
+   "color": 4278225275
   }
  ],
  "tournaments": [
@@ -1188,6 +1253,27 @@
     "t155"
    ],
    "note": "٥٦ مباراة من جدول المرحلة، ٧ جمعات من ١٣ نوفمبر إلى ٢٥ ديسمبر ٢٠٢٦."
+  },
+  {
+   "id": "t-10b",
+   "seasonId": "s-10b",
+   "name": "دوري منطقة القاهرة — براعم ١٠ سنوات بنين (مواليد ٢٠١٧)",
+   "format": "دور من دور واحد — ٣ مباريات في الملعب (٥:٠٠ / ٦:٠٠ / ٧:٠٠ م)",
+   "startDate": "2026-11-07",
+   "endDate": "2027-05-31",
+   "teamIds": [
+    "t156",
+    "t157",
+    "t158",
+    "t159",
+    "t160",
+    "t161",
+    "t162",
+    "t163",
+    "t164",
+    "t165"
+   ],
+   "note": "٤٠ مباراة من جدول المرحلة، ٨ سبتات من ٧ نوفمبر إلى ٢٦ ديسمبر ٢٠٢٦."
   }
  ],
  "matches": [
@@ -6336,6 +6422,486 @@
    "venue": "دجلة المعادى",
    "home": "t144",
    "away": "t151",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-01",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-11-07T18:00:00",
+   "venue": "هليوبوليس الشروق",
+   "home": "t156",
+   "away": "t157",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-02",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-11-07T19:00:00",
+   "venue": "هليوبوليس الشروق",
+   "home": "t158",
+   "away": "t159",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-03",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-11-07T17:00:00",
+   "venue": "الشمس",
+   "home": "t160",
+   "away": "t161",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-04",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-11-07T18:00:00",
+   "venue": "الشمس",
+   "home": "t162",
+   "away": "t163",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-05",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-11-07T19:00:00",
+   "venue": "الشمس",
+   "home": "t164",
+   "away": "t165",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-06",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-11-14T18:00:00",
+   "venue": "هليوبوليدو",
+   "home": "t164",
+   "away": "t163",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-07",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-11-14T19:00:00",
+   "venue": "هليوبوليدو",
+   "home": "t161",
+   "away": "t156",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-08",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-11-14T17:00:00",
+   "venue": "دجلة التجمع",
+   "home": "t160",
+   "away": "t162",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-09",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-11-14T18:00:00",
+   "venue": "دجلة التجمع",
+   "home": "t158",
+   "away": "t157",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-10",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-11-14T19:00:00",
+   "venue": "دجلة التجمع",
+   "home": "t159",
+   "away": "t165",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-11",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-11-21T18:00:00",
+   "venue": "مونديال",
+   "home": "t164",
+   "away": "t160",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-12",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-11-21T19:00:00",
+   "venue": "مونديال",
+   "home": "t163",
+   "away": "t159",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-13",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-11-21T17:00:00",
+   "venue": "دجلة شيراتون",
+   "home": "t156",
+   "away": "t162",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-14",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-11-21T18:00:00",
+   "venue": "دجلة شيراتون",
+   "home": "t158",
+   "away": "t165",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-15",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-11-21T19:00:00",
+   "venue": "دجلة شيراتون",
+   "home": "t157",
+   "away": "t161",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-16",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-11-28T18:00:00",
+   "venue": "دجلة المعادى",
+   "home": "t156",
+   "away": "t164",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-17",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-11-28T19:00:00",
+   "venue": "دجلة المعادى",
+   "home": "t162",
+   "away": "t157",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-18",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-11-28T17:00:00",
+   "venue": "زهور مدينة نصر",
+   "home": "t159",
+   "away": "t160",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-19",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-11-28T18:00:00",
+   "venue": "زهور مدينة نصر",
+   "home": "t158",
+   "away": "t161",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-20",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-11-28T19:00:00",
+   "venue": "زهور مدينة نصر",
+   "home": "t165",
+   "away": "t163",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-21",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-12-05T18:00:00",
+   "venue": "العبور",
+   "home": "t157",
+   "away": "t164",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-22",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-12-05T19:00:00",
+   "venue": "العبور",
+   "home": "t156",
+   "away": "t159",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-23",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-12-05T17:00:00",
+   "venue": "أهلى م نصر",
+   "home": "t158",
+   "away": "t163",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-24",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-12-05T18:00:00",
+   "venue": "أهلى م نصر",
+   "home": "t161",
+   "away": "t162",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-25",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-12-05T19:00:00",
+   "venue": "أهلى م نصر",
+   "home": "t160",
+   "away": "t165",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-26",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-12-12T18:00:00",
+   "venue": "هليوبوليس الشروق",
+   "home": "t157",
+   "away": "t159",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-27",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-12-12T19:00:00",
+   "venue": "هليوبوليس الشروق",
+   "home": "t158",
+   "away": "t162",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-28",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-12-12T17:00:00",
+   "venue": "الشمس",
+   "home": "t163",
+   "away": "t160",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-29",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-12-12T18:00:00",
+   "venue": "الشمس",
+   "home": "t165",
+   "away": "t156",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-30",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-12-12T19:00:00",
+   "venue": "الشمس",
+   "home": "t164",
+   "away": "t161",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-31",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-12-19T18:00:00",
+   "venue": "مونديال",
+   "home": "t162",
+   "away": "t164",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-32",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-12-19T19:00:00",
+   "venue": "مونديال",
+   "home": "t163",
+   "away": "t156",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-33",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-12-19T17:00:00",
+   "venue": "دجلة شيراتون ٢",
+   "home": "t158",
+   "away": "t160",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-34",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-12-19T18:00:00",
+   "venue": "دجلة شيراتون ٢",
+   "home": "t161",
+   "away": "t159",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-35",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-12-19T19:00:00",
+   "venue": "دجلة شيراتون ٢",
+   "home": "t157",
+   "away": "t165",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-36",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-12-26T18:00:00",
+   "venue": "دجلة التجمع ٢",
+   "home": "t163",
+   "away": "t157",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-37",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-12-26T19:00:00",
+   "venue": "دجلة التجمع ٢",
+   "home": "t159",
+   "away": "t162",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-38",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-12-26T17:00:00",
+   "venue": "أهلى م نصر ٢",
+   "home": "t161",
+   "away": "t165",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-39",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-12-26T18:00:00",
+   "venue": "أهلى م نصر ٢",
+   "home": "t158",
+   "away": "t164",
+   "status": "scheduled",
+   "sets": []
+  },
+  {
+   "id": "m10b-40",
+   "seasonId": "s-10b",
+   "tournamentId": "t-10b",
+   "round": "دور المجموعات",
+   "date": "2026-12-26T19:00:00",
+   "venue": "أهلى م نصر ٢",
+   "home": "t160",
+   "away": "t156",
    "status": "scheduled",
    "sets": []
   }
