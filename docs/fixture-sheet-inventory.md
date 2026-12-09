@@ -369,6 +369,10 @@ One row on that page is a new state: row 8, دجلة المعادى × جرين 
 with «لا الغي» in the court column, i.e. the match was called off. That is not «مؤجل» and the
 app has no cancelled state yet.
 
+**Saturday 21 Nov — all 20 rows found.** `2026-11-20_daily-49823c8d.jpg` prints ٢٠٢٦/١١/٢١:
+10 boys rows 1-5 and 10 girls rows 6-20, every row on that date with the same court and slot.
+The sheet numbers the second band ٣-١٧ instead of ٦-٢٠, which is a printing slip on the page.
+
 **Saturday 5 Dec — all 20 rows found.** `2026-12-04_daily-833ddb58.jpg` prints ٢٠٢٦/١٢/٠٥:
 10 boys rows 1-5 and 10 girls rows 6-20, every row on that date with the same court and slot.
 
@@ -468,9 +472,10 @@ no new date for any of them, so their dates and courts stay as the tables have t
 
 ## Tally
 
-29 of the 30 daily pages are transcribed into `tools/sheets/daily/` and checked against the
-feed with `tools/check_daily.py`. 
+All 30 daily pages are transcribed into `tools/sheets/daily/` and checked against the feed with
+`tools/check_daily.py`. None missing.
 
 What the pages show overall: the sheets confirm the loaded tables match by match for every
 stage the feed carries, apart from the date shifts and kick-off differences recorded above.
-The one structural gap is 11 girls, which has no season in the feed at all.
+The Friday pages are held, and the one structural gap is 11 girls, which has no season in the
+feed at all.
