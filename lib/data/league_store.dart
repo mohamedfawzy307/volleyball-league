@@ -1,0 +1,213 @@
+import 'dart:convert';
+
+import 'package:flutter/foundation.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+import '../models/league.dart';
+import 'sample_data.dart';
+
+/// مخزن بيانات الدوري: بيانات البداية + أي تعديلات يحفظها المستخدم على الجهاز.
+class LeagueStore extends ChangeNotifier {
+  LeagueStore._();
+
+  static final LeagueStore instance = LeagueStore._();
+
+  static const String _matchesKey = 'vl.results.v1';
+  static const String _videosKey = 'vl.videos.v1';
+  static const String _seasonKey = 'vl.season.v1';
+
+  final List<Season> seasons = sampleSeasons;
+  final List<Team> teams = sampleTeams;
+  final List<Tournament> tournaments = sampleTournaments;
+
+  List<LeagueMatch> matches = <LeagueMatch>[];
+  List<LeagueVideo> videos = <LeagueVideo>[];
+  String selectedSeasonId = currentSeasonId;
+  bool loaded = false;
+
+  Future<void> load() async {
+    matches = buildSampleMatches();
+    videos = buildSampleVideos();
+    try {
+      final SharedPreferences prefs = await SharedPreferences.getInstance();
+      final String? rawMatches = prefs.getString(_matchesKey);
+      if (rawMatches != null && rawMatches.isNotEmpty) {
+        final Map<String, dynamic> saved =
+            jsonDecode(rawMatches) as Map<String, dynamic>;
+        for (final LeagueMatch match in matches) {
+          final Object? entry = saved[match.id];
+          if (entry is Map<String, dynamic>) {
+            match.applyResultJson(entry);
+          }
+        }
+      }
+      final String? rawVideos = prefs.getString(_videosKey);
+      if (rawVideos != null && rawVideos.isNotEmpty) {
+        final List<dynamic> list = jsonDecode(rawVideos) as List<dynamic>;
+        videos = list
+            .map((dynamic e) => LeagueVideo.fromJson(e as Map<String, dynamic>))
+            .toList();
+      }
+      final String? season = prefs.getString(_seasonKey);
+      if (season != null && seasons.any((Season s) => s.id == season)) {
+        selectedSeasonId = season;
+      }
+    } catch (_) {
+      // التخزين المحلي غير متاح: يعمل التطبيق ببيانات البداية فقط.
+    }
+    loaded = true;
+    notifyListeners();
+  }
+
+  Team teamById(String id) {
+    for (final Team team in teams) {
+      if (team.id == id) return team;
+    }
+    return Team(id: id, name: id, shortName: id, colorValue: 0xFF607D8B);
+  }
+
+  Season get selectedSeason {
+    for (final Season season in seasons) {
+      if (season.id == selectedSeasonId) return season;
+    }
+    return seasons.first;
+  }
+
+  List<LeagueMatch> get seasonMatches {
+    final List<LeagueMatch> list = matches
+        .where((LeagueMatch m) => m.seasonId == selectedSeasonId)
+        .toList();
+    list.sort((LeagueMatch a, LeagueMatch b) => a.date.compareTo(b.date));
+    return list;
+  }
+
+  List<LeagueMatch> get playedMatches =>
+      seasonMatches.where((LeagueMatch m) => m.isPlayed).toList();
+
+  List<LeagueMatch> get upcomingMatches =>
+      seasonMatches.where((LeagueMatch m) => !m.isPlayed).toList();
+
+  List<Tournament> get seasonTournaments => tournaments
+      .where((Tournament t) => t.seasonId == selectedSeasonId)
+      .toList();
+
+  List<LeagueMatch> matchesForTeam(String teamId) => seasonMatches
+      .where((LeagueMatch m) =>
+          m.homeTeamId == teamId || m.awayTeamId == teamId)
+      .toList();
+
+  LeagueMatch? matchById(String? id) {
+    if (id == null) return null;
+    for (final LeagueMatch match in matches) {
+      if (match.id == id) return match;
+    }
+    return null;
+  }
+
+  List<LeagueVideo> get seasonVideos {
+    final List<LeagueVideo> list = videos.where((LeagueVideo video) {
+      final LeagueMatch? match = matchById(video.matchId);
+      return match == null || match.seasonId == selectedSeasonId;
+    }).toList();
+    list.sort((LeagueVideo a, LeagueVideo b) => b.addedAt.compareTo(a.addedAt));
+    return list;
+  }
+
+  List<LeagueVideo> videosForMatch(String matchId) =>
+      videos.where((LeagueVideo v) => v.matchId == matchId).toList();
+
+  Future<void> setSeason(String seasonId) async {
+    selectedSeasonId = seasonId;
+    notifyListeners();
+    await _write(_seasonKey, seasonId);
+  }
+
+  Future<void> saveResult(String matchId, List<SetScore> sets) async {
+    final LeagueMatch? match = matchById(matchId);
+    if (match == null) return;
+    match.sets = sets;
+    match.status = sets.isEmpty ? MatchStatus.scheduled : MatchStatus.played;
+    notifyListeners();
+    await _persistMatches();
+  }
+
+  Future<void> clearResult(String matchId) async {
+    final LeagueMatch? match = matchById(matchId);
+    if (match == null) return;
+    match.sets = <SetScore>[];
+    match.status = MatchStatus.scheduled;
+    notifyListeners();
+    await _persistMatches();
+  }
+
+  Future<void> addVideo({
+    required String title,
+    required String url,
+    String? matchId,
+  }) async {
+    videos.add(LeagueVideo(
+      id: 'v-${DateTime.now().microsecondsSinceEpoch}',
+      title: title,
+      url: url,
+      matchId: matchId,
+      addedAt: DateTime.now(),
+    ));
+    notifyListeners();
+    await _persistVideos();
+  }
+
+  Future<void> updateVideoUrl(String videoId, String url) async {
+    for (int i = 0; i < videos.length; i++) {
+      if (videos[i].id == videoId) {
+        videos[i] = LeagueVideo(
+          id: videos[i].id,
+          title: videos[i].title,
+          url: url,
+          matchId: videos[i].matchId,
+          addedAt: videos[i].addedAt,
+        );
+      }
+    }
+    notifyListeners();
+    await _persistVideos();
+  }
+
+  Future<void> removeVideo(String videoId) async {
+    videos.removeWhere((LeagueVideo v) => v.id == videoId);
+    notifyListeners();
+    await _persistVideos();
+  }
+
+  Future<void> resetAll() async {
+    matches = buildSampleMatches();
+    videos = buildSampleVideos();
+    selectedSeasonId = currentSeasonId;
+    notifyListeners();
+    await _persistMatches();
+    await _persistVideos();
+    await _write(_seasonKey, currentSeasonId);
+  }
+
+  Future<void> _persistMatches() async {
+    final Map<String, dynamic> data = <String, dynamic>{
+      for (final LeagueMatch match in matches) match.id: match.resultJson(),
+    };
+    await _write(_matchesKey, jsonEncode(data));
+  }
+
+  Future<void> _persistVideos() async {
+    await _write(
+      _videosKey,
+      jsonEncode(videos.map((LeagueVideo v) => v.toJson()).toList()),
+    );
+  }
+
+  Future<void> _write(String key, String value) async {
+    try {
+      final SharedPreferences prefs = await SharedPreferences.getInstance();
+      await prefs.setString(key, value);
+    } catch (_) {
+      // تجاهل: البيانات تبقى في الذاكرة لهذه الجلسة.
+    }
+  }
+}
