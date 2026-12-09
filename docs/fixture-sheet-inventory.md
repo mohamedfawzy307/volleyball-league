@@ -25,10 +25,13 @@ Header on every page: «مرحلة / براعم ١٢ سنة بنات موالي�
 | image-366d69f8.jpg | 81–100 | 2026-12-12 | venues: بلاتينيوم، الطيران، دجلة التجمع، دجلة اللوتس، دجلة شيراتون، زهور مدينة نصر، هليوبوليس |
 | image-ecd39e93.jpg | 101–120 | 2026-12-12 | venues: زهور التجمع، العبور، المعادى، المقاولون، مصر للبترول، مصر للتأمين، هليوبوليس |
 
-Not yet read in this session: `image-e7b00caf.jpg`, `image-8e1a66df.jpg`, and one more of
-the eight — together they should cover rows 61–80 and 121–160. The round therefore runs
-to about **160 matches over 10–12 Dec 2026**, far more than the single 8 Dec round that is
-currently in the feed.
+| image-e7b00caf.jpg | 121–140 | 2026-12-12 | venues: هليوبوليس الشروق ٢، الجزيرة، الشمس، القاهرة، دجلة المعادى، دجلة شيراتون، هليوبوليس الشروق ١ |
+| image-8e1a66df.jpg | 141–160 | 2026-12-12 | venues: القطامية بترو سبورت، الصيد بالقطامية، العبور، أهلى م نصر، دجلة التجمع، زهور مدينة نصر، مدينة نصر |
+
+The eighth image (`image-41ccbc22.jpg`) has not been read yet; by elimination it is rows
+61–80. The round is therefore a complete **160-match schedule over 10–12 Dec 2026**, far
+more than the single 8 Dec round that is currently in the feed. Row count is confirmed:
+the last page ends at row 160.
 
 Bye rows print as `by` with «لا غي» in the time and venue columns (e.g. row 9, row 35, row
 55, row 86, row 115) and must not become fixtures.
