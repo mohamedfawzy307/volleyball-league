@@ -337,6 +337,19 @@ differ on start time only (sheet first, feed second), feed keeps the booklet:
 السكة الحديد × هليوبوليس الشروق ب 17:00 / 18:30؛ المقاولون × جرين هيلز 18:30 / 17:00.
 The time cells of rows 3, 4, 11 and 12 are printed on a yellow background on the sheet.
 
+**Sunday 6 Dec — 21 of 29 rows found.** `2026-12-05_daily-ba77b697.jpg` prints ٢٠٢٦/١٢/٠٦.
+Three bands: 12 boys (rows 1-8), «بنات ١٣» (rows 9-20, groups 5-8) and 13 boys (rows 21-29,
+prelim groups 1-4). My first read had the last two bands the wrong way round; the pair search
+against the feed put them right.
+
+- 13g groups 5-8: all 12 rows found, 6 Dec.
+- 13b prelim groups 1-4: all 9 rows found, 6 Dec.
+- 12 boys: the feed carries the same eight fixtures on **Friday 4 Dec**, the sheet prints
+  Sunday 6 Dec. Feed keeps the booklet. Three further differences on that round: the sheet
+  has المقاولون × مصر للبترول at زهور مدينة نصر (feed: أهلى م نصر٢) and الأهلى × دجلة شيراتون
+  at 18:30 زهور مدينة نصر (feed: 19:30 أهلى م نصر٢), and it prints زهور مدينة نصر × الشمس
+  where the feed has الشمس × زهور مدينة نصر (home and away swapped).
+
 **Tuesday 24 Nov — all 18 rows found.** `2026-11-23_daily-29c4a0fd.jpg` prints ٢٠٢٦/١١/٢٤,
 band «أشبال ١٢ بنات مواليد ٢٠١٥». Every one of the 18 rows matches an existing 12g fixture on
 24 Nov. Four rows disagree with the feed on time or court; the feed keeps the booklet and the
