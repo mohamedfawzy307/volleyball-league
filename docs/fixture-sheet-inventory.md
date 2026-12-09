@@ -347,6 +347,9 @@ The time cells of rows 3, 4, 11 and 12 are printed on a yellow background on the
   (see below).
 - 26 Nov (file 11-25): 11 boys all 6 rows found. The fourteen rows above them are 11 girls.
 
+- 3 Dec (file 12-02): 11 boys all 6 rows found. The fourteen rows above them are 11 girls
+  again, same band.
+
 **11 girls is a competition the feed does not carry at all.** The band reads «براعم ١١ بنات
 مواليد ٢٠١٦» on both the 19 and the 26 Nov pages, and none of those pairs exists in any of the
 nine seasons in `data/league.json`. The nine seasons are 9 boys and girls, 10 boys and girls,
@@ -449,3 +452,9 @@ for those to carry their own «مؤجل» state in the app while keeping the dat
 
 They now carry `status: "postponed"` in the feed (`tools/set_postponed.py`). The sheet prints
 no new date for any of them, so their dates and courts stay as the tables have them.
+
+
+## Tally
+
+28 of the 30 daily pages are transcribed into `tools/sheets/daily/` and checked against the
+feed with `tools/check_daily.py`. Pages still without a transcription file: 2026-11-20_daily-49823c8d.jpg، 2026-12-04_daily-833ddb58.jpg.
