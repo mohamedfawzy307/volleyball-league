@@ -15,7 +15,7 @@ class HomeScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final LeagueStore store = LeagueStore.instance;
     final List<TeamRecord> table = computeStandings(
-      teams: store.teams,
+      teams: store.seasonTeams,
       matches: store.seasonMatches,
     );
     final List<LeagueMatch> upcoming = store.upcomingMatches;

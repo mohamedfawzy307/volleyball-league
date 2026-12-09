@@ -81,6 +81,17 @@ class LeagueStore extends ChangeNotifier {
     return list;
   }
 
+  /// فرق الموسم المختار فقط (كل مرحلة لها فرقها حتى لو تشابهت الأسماء).
+  List<Team> get seasonTeams {
+    final Set<String> ids = <String>{
+      for (final LeagueMatch m in seasonMatches) ...<String>[m.homeTeamId, m.awayTeamId],
+    };
+    final List<Team> list =
+        teams.where((Team t) => ids.contains(t.id)).toList();
+    list.sort((Team a, Team b) => a.name.compareTo(b.name));
+    return list;
+  }
+
   List<LeagueMatch> get playedMatches =>
       seasonMatches.where((LeagueMatch m) => m.isPlayed).toList();
 

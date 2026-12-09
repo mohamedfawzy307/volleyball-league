@@ -13,7 +13,7 @@ class TeamsScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final LeagueStore store = LeagueStore.instance;
     final List<TeamRecord> table = computeStandings(
-      teams: store.teams,
+      teams: store.seasonTeams,
       matches: store.seasonMatches,
     );
 
@@ -32,7 +32,7 @@ class TeamsScreen extends StatelessWidget {
                 ),
               ),
             ),
-            Pill(label: '${store.teams.length} فرق', color: kPrimary),
+            Pill(label: '${store.seasonTeams.length} فرق', color: kPrimary),
           ],
         ),
         const SizedBox(height: 12),
