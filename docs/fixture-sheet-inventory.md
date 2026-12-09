@@ -337,6 +337,17 @@ differ on start time only (sheet first, feed second), feed keeps the booklet:
 السكة الحديد × هليوبوليس الشروق ب 17:00 / 18:30؛ المقاولون × جرين هيلز 18:30 / 17:00.
 The time cells of rows 3, 4, 11 and 12 are printed on a yellow background on the sheet.
 
+**Saturday 28 Nov — 20 of 24 rows found.** `2026-11-27_daily-09a70843.jpg` prints ٢٠٢٦/١١/٢٨.
+The band column at full resolution shows four bands, not three: 9 girls (rows 1-2), 9 boys
+(rows 3-4), 10 boys (rows 5-9) and 10 girls (rows 10-24).
+
+- 10 boys rows 5-9: all five found on 28 Nov, same court and slot.
+- 10 girls rows 10-24: all fifteen found on 28 Nov. Three differ on start time, feed keeps the
+  booklet: المقاولون × الطيران 17:30 / 17:00، النصر × السكة الحديد 19:00 / 18:30،
+  القاهرة × هليوبوليس 20:30 / 20:00 (all at القاهرة).
+- 9 girls and 9 boys rows 1-4: the feed carries the same four fixtures on **Friday 27 Nov** at
+  13:00 and 14:00, the sheet prints Saturday 28 Nov at 15:00 and 16:00. Feed keeps the booklet.
+
 **Sunday 6 Dec — 21 of 29 rows found.** `2026-12-05_daily-ba77b697.jpg` prints ٢٠٢٦/١٢/٠٦.
 Three bands: 12 boys (rows 1-8), «بنات ١٣» (rows 9-20, groups 5-8) and 13 boys (rows 21-29,
 prelim groups 1-4). My first read had the last two bands the wrong way round; the pair search
