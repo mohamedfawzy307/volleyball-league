@@ -80,9 +80,17 @@ class LeagueStore extends ChangeNotifier {
       if (parsed is Map<String, dynamic>) raw = parsed;
     } catch (_) {}
     try {
-      final http.Response response = await http
-          .get(Uri.parse(data.feedUrl))
-          .timeout(const Duration(seconds: 8));
+      // كسر الكاش: raw.githubusercontent بيخزّن النسخة ٥ دقايق، فبنبعت
+      // رقم عشوائي مع كل طلب عشان التطبيق يشوف أي تعديل في الـfeed فورًا.
+      final Uri feedUri = Uri.parse(data.feedUrl).replace(
+        queryParameters: <String, String>{
+          'v': '${DateTime.now().millisecondsSinceEpoch}',
+        },
+      );
+      final http.Response response = await http.get(
+        feedUri,
+        headers: const <String, String>{'Cache-Control': 'no-cache'},
+      ).timeout(const Duration(seconds: 8));
       if (response.statusCode == 200) {
         final Object? remote = jsonDecode(utf8.decode(response.bodyBytes));
         if (remote is Map<String, dynamic> && remote['matches'] is List) {

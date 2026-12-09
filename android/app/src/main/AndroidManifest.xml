@@ -1,4 +1,8 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- التطبيق بيقرأ الجداول من الـfeed البعيد وقت التشغيل، فلازم صلاحية النت
+         في نسخة الـrelease كمان (فلاتر بيحطها في debug/profile بس). -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
     <application
         android:label="Cairo Volleyball"
         android:name="${applicationName}"

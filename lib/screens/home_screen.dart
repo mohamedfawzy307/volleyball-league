@@ -45,6 +45,13 @@ class HomeScreen extends StatelessWidget {
                     store.selectedSeason.name,
                     style: const TextStyle(fontSize: 13, color: kInkSoft),
                   ),
+                  const SizedBox(height: 2),
+                  Text(
+                    store.feedFromRemote
+                        ? 'البيانات من السيرفر · آخر تحديث ${store.feedUpdated ?? "—"}'
+                        : 'نسخة مدمجة داخل التطبيق (مفيش اتصال بالسيرفر)',
+                    style: const TextStyle(fontSize: 10.5, color: kInkSoft),
+                  ),
                 ],
               ),
             ),
