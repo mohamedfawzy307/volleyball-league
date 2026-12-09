@@ -320,6 +320,15 @@ The 18 Nov page carries groups 2-8 only, so group 1's round 3 is not on it: it w
 on **Sunday 22 Nov**, not Wednesday 18 Nov. The feed keeps the booklet's 18 Nov. Another
 one-day-plus shift, same class as the 12g 1-2 Dec case; recorded, not changed.
 
+**Friday 4 Dec — held, not loaded.** `2026-12-03_daily-11aa1110.jpg` prints ٢٠٢٦/١٢/٠٤, bands
+«أشبال ١٠ بنات مواليد ٢٠١٦/٢٠١٧» (10g, rows 1-8) and «براعم ١١ بنين مواليد ٢٠١٥/٢٠١٦» (11b,
+rows 9-13). All 13 rows miss on that date. In the feed 10g plays Saturdays only and 11b
+Thursdays only, so a Friday sheet for both stages is a day off both ladders. Three of the
+pairs do exist on other dates (دجلة التجمع × دجلة شيراتون on 5 Dec، دجلة المعادى × زهور مدينة
+نصر on 28 Nov، الطيران × هليوبوليس الشروق أ on 12 Dec), which reads as a shifted print rather
+than new fixtures. Held with the 27 Nov rows. Full transcription kept in
+`tools/sheets/daily/2026-12-04.json`.
+
 **Tuesday 8 Dec — all 19 rows found.** `2026-12-07_daily-a1cfbd9e.jpg` prints ٢٠٢٦/١٢/٠٨,
 band «أشبال ١٢ بنات مواليد ٢٠١٥». Every row matches an existing 12g fixture on 8 Dec. Six rows
 differ on start time only (sheet first, feed second), feed keeps the booklet:
