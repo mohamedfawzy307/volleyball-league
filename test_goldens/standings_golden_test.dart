@@ -22,6 +22,7 @@ void main() {
   testWidgets('ترتيب أشبال ١٣ سنة بنين مقسّم على المجموعات الأربع',
       (WidgetTester tester) async {
     await _loadFonts();
+    // ignore: invalid_use_of_visible_for_testing_member
     SharedPreferences.setMockInitialValues(<String, Object>{});
     final LeagueStore store = LeagueStore.instance;
     await tester.runAsync(() => store.load());
