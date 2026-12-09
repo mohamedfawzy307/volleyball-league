@@ -337,6 +337,26 @@ differ on start time only (sheet first, feed second), feed keeps the booklet:
 السكة الحديد × هليوبوليس الشروق ب 17:00 / 18:30؛ المقاولون × جرين هيلز 18:30 / 17:00.
 The time cells of rows 3, 4, 11 and 12 are printed on a yellow background on the sheet.
 
+**Two more pages, and one stage the feed does not have.**
+
+- 8 Nov (file 11-07): 13 boys all 9 rows found, same courts and slots. The eight 12 boys
+  fixtures sit on **Friday 6 Nov** in the feed, the sheet prints Sunday 8 Nov.
+- 15 Nov (file 11-14): 13 boys all 9 rows found. The eight 12 boys fixtures sit on
+  **Friday 13 Nov** in the feed, the sheet prints Sunday 15 Nov.
+- 19 Nov (file 11-18): 11 boys all 6 rows found. The twelve rows above them are **11 girls**
+  (see below).
+- 26 Nov (file 11-25): 11 boys all 6 rows found. The fourteen rows above them are 11 girls.
+
+**11 girls is a competition the feed does not carry at all.** The band reads «براعم ١١ بنات
+مواليد ٢٠١٦» on both the 19 and the 26 Nov pages, and none of those pairs exists in any of the
+nine seasons in `data/league.json`. The nine seasons are 9 boys and girls, 10 boys and girls,
+11 boys, 12 boys and girls, 13 boys and girls. So the app is missing an entire stage; I have
+not created it from daily pages alone, because that would be a season built from fragments
+rather than from its own fixture table. It needs the 11 girls table.
+
+**12 boys run on Fridays.** Three Sunday pages (8, 15 Nov and 6 Dec) print the same 12 boys
+rounds the feed carries on the Friday two days earlier. The feed keeps the booklet, as agreed.
+
 **Saturday 28 Nov — 20 of 24 rows found.** `2026-11-27_daily-09a70843.jpg` prints ٢٠٢٦/١١/٢٨.
 The band column at full resolution shows four bands, not three: 9 girls (rows 1-2), 9 boys
 (rows 3-4), 10 boys (rows 5-9) and 10 girls (rows 10-24).
