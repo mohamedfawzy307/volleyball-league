@@ -21,8 +21,8 @@ class _MatchesScreenState extends State<MatchesScreen> {
     final LeagueStore store = LeagueStore.instance;
     final List<LeagueMatch> all = store.seasonMatches;
     final List<LeagueMatch> shown = switch (_filter) {
-      1 => all.where((LeagueMatch m) => !m.isPlayed).toList(),
-      2 => all.where((LeagueMatch m) => m.isPlayed).toList(),
+      1 => all.where((LeagueMatch m) => m.phase == MatchPhase.upcoming).toList(),
+      2 => all.where((LeagueMatch m) => m.phase != MatchPhase.upcoming).toList(),
       _ => all,
     };
 
@@ -156,6 +156,8 @@ class _MatchCard extends StatelessWidget {
                 style: const TextStyle(fontSize: 11.5, color: kInkSoft),
               ),
               const Spacer(),
+              _PhaseChip(match: match),
+              const SizedBox(width: 6),
               if (hasVideo)
                 const Padding(
                   padding: EdgeInsets.only(left: 6),
@@ -210,6 +212,38 @@ class _MatchCard extends StatelessWidget {
   }
 }
 
+/// شريحة حالة المباراة: النتيجة لو فيه نتيجة، «منتهية» لو معادها عدّى، «قادمة» غير كده.
+class _PhaseChip extends StatelessWidget {
+  const _PhaseChip({required this.match});
+
+  final LeagueMatch match;
+
+  @override
+  Widget build(BuildContext context) {
+    final (String label, Color color) = switch (match.phase) {
+      MatchPhase.played => ('انتهت ${match.scoreLabel}', kPrimary),
+      MatchPhase.ended => ('منتهية', kInkSoft),
+      MatchPhase.upcoming => ('قادمة', kAccent),
+    };
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+      decoration: BoxDecoration(
+        color: color.withValues(alpha: 0.10),
+        borderRadius: BorderRadius.circular(999),
+        border: Border.all(color: color.withValues(alpha: 0.35)),
+      ),
+      child: Text(
+        label,
+        style: TextStyle(
+          fontSize: 10.5,
+          fontWeight: FontWeight.w700,
+          color: color,
+        ),
+      ),
+    );
+  }
+}
+
 class _ScoreBox extends StatelessWidget {
   const _ScoreBox({required this.match, required this.home});
 
@@ -232,7 +266,7 @@ class _ScoreBox extends StatelessWidget {
         borderRadius: BorderRadius.circular(8),
       ),
       child: Text(
-        match.isPlayed ? '$value' : '-',
+        match.isPlayed ? '$value' : '·',
         style: TextStyle(
           fontSize: 13,
           fontWeight: FontWeight.w700,

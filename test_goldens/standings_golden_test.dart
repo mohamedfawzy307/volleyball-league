@@ -1,3 +1,4 @@
+import 'dart:io';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
@@ -16,6 +17,15 @@ Future<void> _loadFonts() async {
     loader.addFont(rootBundle.load(f));
   }
   await loader.load();
+  final File iconFile = File(
+      '/tmp/flutter/bin/cache/artifacts/material_fonts/MaterialIcons-Regular.otf');
+  if (iconFile.existsSync()) {
+    final ByteData bytes =
+        ByteData.sublistView(Uint8List.fromList(iconFile.readAsBytesSync()));
+    final FontLoader icons = FontLoader('MaterialIcons')
+      ..addFont(Future<ByteData>.value(bytes));
+    await icons.load();
+  }
 }
 
 void main() {

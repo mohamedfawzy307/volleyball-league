@@ -7986,8 +7986,25 @@
    "venue": "هليوبوليدو",
    "home": "t184",
    "away": "t187",
-   "status": "scheduled",
-   "sets": [],
+   "status": "played",
+   "sets": [
+    {
+     "home": 25,
+     "away": 20
+    },
+    {
+     "home": 22,
+     "away": 25
+    },
+    {
+     "home": 25,
+     "away": 18
+    },
+    {
+     "home": 25,
+     "away": 21
+    }
+   ],
    "group": "الدور التمهيدي — المجموعة الأولى"
   },
   {
@@ -7999,9 +8016,11 @@
    "venue": "هليوبوليدو",
    "home": "t185",
    "away": "t186",
-   "status": "scheduled",
+   "status": "played",
    "sets": [],
-   "group": "الدور التمهيدي — المجموعة الأولى"
+   "group": "الدور التمهيدي — المجموعة الأولى",
+   "homeScore": 3,
+   "awayScore": 2
   },
   {
    "id": "m13b-03",

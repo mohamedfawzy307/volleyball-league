@@ -161,6 +161,39 @@ class LeagueStore extends ChangeNotifier {
     return list;
   }
 
+  /// كل المراحل السنية اللي النادي ده بيلعب فيها (بنفس الاسم)، الموسم المختار الأول.
+  List<ClubEntry> clubEntries(String clubName) {
+    final List<ClubEntry> out = <ClubEntry>[];
+    for (final Season season in seasons) {
+      Team? found;
+      final List<LeagueMatch> seasonMatchesForClub = <LeagueMatch>[];
+      for (final LeagueMatch m in matches) {
+        if (m.seasonId != season.id) continue;
+        final Team home = teamById(m.homeTeamId);
+        final Team away = teamById(m.awayTeamId);
+        if (home.name == clubName) found ??= home;
+        if (away.name == clubName) found ??= away;
+        if (home.name == clubName || away.name == clubName) {
+          seasonMatchesForClub.add(m);
+        }
+      }
+      if (found == null || seasonMatchesForClub.isEmpty) continue;
+      seasonMatchesForClub
+          .sort((LeagueMatch a, LeagueMatch b) => a.date.compareTo(b.date));
+      out.add(ClubEntry(
+        season: season,
+        team: found,
+        matches: seasonMatchesForClub,
+      ));
+    }
+    out.sort((ClubEntry a, ClubEntry b) {
+      if (a.season.id == selectedSeasonId) return -1;
+      if (b.season.id == selectedSeasonId) return 1;
+      return 0;
+    });
+    return out;
+  }
+
   /// مجموعات الموسم المختار بترتيب ظهورها في الـfeed.
   /// فاضية لو المسابقة من غير مجموعات (دوري واحد).
   List<String> get seasonGroups {
@@ -192,8 +225,10 @@ class LeagueStore extends ChangeNotifier {
   List<LeagueMatch> get playedMatches =>
       seasonMatches.where((LeagueMatch m) => m.isPlayed).toList();
 
-  List<LeagueMatch> get upcomingMatches =>
-      seasonMatches.where((LeagueMatch m) => !m.isPlayed).toList();
+  /// المباريات اللي لسه جاية بس: معادها في المستقبل ومفيش نتيجة.
+  List<LeagueMatch> get upcomingMatches => seasonMatches
+      .where((LeagueMatch m) => m.phase == MatchPhase.upcoming)
+      .toList();
 
   List<Tournament> get seasonTournaments => tournaments
       .where((Tournament t) => t.seasonId == selectedSeasonId)
@@ -318,4 +353,17 @@ class LeagueStore extends ChangeNotifier {
       // تجاهل: البيانات تبقى في الذاكرة لهذه الجلسة.
     }
   }
+}
+
+/// مرحلة سنية واحدة لنادي معيّن: الموسم + فريقه فيه + مبارياته.
+class ClubEntry {
+  ClubEntry({
+    required this.season,
+    required this.team,
+    required this.matches,
+  });
+
+  final Season season;
+  final Team team;
+  final List<LeagueMatch> matches;
 }

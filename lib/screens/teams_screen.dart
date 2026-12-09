@@ -5,6 +5,7 @@ import '../logic/standings.dart';
 import '../models/league.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
+import 'match_detail_screen.dart';
 
 class TeamsScreen extends StatelessWidget {
   const TeamsScreen({super.key});
@@ -70,6 +71,11 @@ class TeamsScreen extends StatelessWidget {
                             color: kInkSoft,
                           ),
                         ),
+                        const SizedBox(height: 3),
+                        Text(
+                          _stagesLabel(store, record.teamName),
+                          style: const TextStyle(fontSize: 11, color: kAccent),
+                        ),
                       ],
                     ),
                   ),
@@ -113,8 +119,16 @@ class TeamsScreen extends StatelessWidget {
       ],
     );
   }
+
+  String _stagesLabel(LeagueStore store, String clubName) {
+    final int count = store.clubEntries(clubName).length;
+    if (count <= 1) return 'مرحلة سنية واحدة';
+    return 'بيلعب في $count مراحل سنية';
+  }
 }
 
+/// صفحة الفريق: كل المراحل السنية اللي النادي بيلعب فيها، الموسم المختار الأول،
+/// وكل مرحلة فيها مبارياتها اللي تفتح على تفاصيل المباراة.
 class TeamDetailScreen extends StatelessWidget {
   const TeamDetailScreen({super.key, required this.teamId});
 
@@ -124,12 +138,9 @@ class TeamDetailScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final LeagueStore store = LeagueStore.instance;
     final Team team = store.teamById(teamId);
-    final List<LeagueMatch> matches = store.matchesForTeam(teamId);
-    final List<LeagueMatch> played =
-        matches.where((LeagueMatch m) => m.isPlayed).toList();
-    final int wins = played
-        .where((LeagueMatch m) => m.winnerTeamId == teamId)
-        .length;
+    final List<ClubEntry> entries = store.clubEntries(team.name);
+    final int totalMatches =
+        entries.fold<int>(0, (int sum, ClubEntry e) => sum + e.matches.length);
 
     return Scaffold(
       appBar: AppBar(title: Text(team.name)),
@@ -155,7 +166,7 @@ class TeamDetailScreen extends StatelessWidget {
                       ),
                       const SizedBox(height: 6),
                       Text(
-                        '${played.length} مباراة لعبت · $wins فوز · ${played.length - wins} خسارة',
+                        '${entries.length} مرحلة سنية · $totalMatches مباراة',
                         style: const TextStyle(fontSize: 12.5, color: kInkSoft),
                       ),
                     ],
@@ -165,55 +176,126 @@ class TeamDetailScreen extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 18),
-          const SectionHeader(title: 'مباريات الفريق'),
-          if (matches.isEmpty)
+          if (entries.isEmpty)
             const EmptyState(
               icon: Icons.calendar_month,
               title: 'لا توجد مباريات',
-              message: 'لم تُجدول مباريات لهذا الفريق في هذا الموسم.',
+              message: 'لم تُجدول مباريات لهذا الفريق.',
             )
           else
-            for (final LeagueMatch match in matches)
+            for (final ClubEntry entry in entries)
               Padding(
-                padding: const EdgeInsets.only(bottom: 10),
-                child: SurfaceCard(
-                  child: Row(
-                    children: <Widget>[
-                      Expanded(
-                        child: Text(
-                          match.round,
-                          style: const TextStyle(
-                            fontSize: 12,
-                            color: kInkSoft,
-                          ),
-                        ),
-                      ),
-                      Text(
-                        match.isPlayed
-                            ? (match.winnerTeamId == teamId ? 'فوز' : 'خسارة')
-                            : 'قادمة',
-                        style: TextStyle(
-                          fontSize: 12,
-                          fontWeight: FontWeight.w700,
-                          color: !match.isPlayed
-                              ? kInkSoft
-                              : (match.winnerTeamId == teamId ? kWin : kLoss),
-                        ),
-                      ),
-                      const SizedBox(width: 10),
-                      Text(
-                        match.isPlayed ? match.scoreLabel : formatDate(match.date),
-                        style: const TextStyle(
-                          fontSize: 12.5,
-                          color: kInk,
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
+                padding: const EdgeInsets.only(bottom: 14),
+                child: _SeasonBlock(entry: entry),
               ),
         ],
       ),
     );
+  }
+}
+
+class _SeasonBlock extends StatelessWidget {
+  const _SeasonBlock({required this.entry});
+
+  final ClubEntry entry;
+
+  @override
+  Widget build(BuildContext context) {
+    final LeagueStore store = LeagueStore.instance;
+    final bool selected = store.selectedSeasonId == entry.season.id;
+    final int wins = entry.matches
+        .where((LeagueMatch m) =>
+            m.isPlayed && m.winnerTeamId == entry.team.id)
+        .length;
+    final int played = entry.matches.where((LeagueMatch m) => m.isPlayed).length;
+
+    return SurfaceCard(
+      padding: const EdgeInsets.fromLTRB(12, 12, 12, 8),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: <Widget>[
+          InkWell(
+            onTap: () async {
+              await store.setSeason(entry.season.id);
+              if (context.mounted) Navigator.of(context).pop();
+            },
+            child: Row(
+              children: <Widget>[
+                Expanded(
+                  child: Text(
+                    entry.season.name,
+                    style: const TextStyle(
+                      fontSize: 14.5,
+                      fontWeight: FontWeight.w700,
+                      color: kInk,
+                    ),
+                  ),
+                ),
+                if (selected)
+                  const Padding(
+                    padding: EdgeInsets.only(left: 6),
+                    child: Pill(label: 'المرحلة المختارة', color: kPrimary),
+                  ),
+                const Icon(Icons.chevron_left, size: 18, color: kInkSoft),
+              ],
+            ),
+          ),
+          const SizedBox(height: 2),
+          Text(
+            '${entry.matches.length} مباراة · $played لعبت · $wins فوز',
+            style: const TextStyle(fontSize: 11.5, color: kInkSoft),
+          ),
+          const Divider(height: 16, color: kLine),
+          for (final LeagueMatch match in entry.matches)
+            InkWell(
+              onTap: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(
+                  builder: (BuildContext context) =>
+                      MatchDetailScreen(matchId: match.id),
+                ),
+              ),
+              child: Padding(
+                padding: const EdgeInsets.symmetric(vertical: 6),
+                child: Row(
+                  children: <Widget>[
+                    Expanded(
+                      child: Text(
+                        '${match.round} · ${_opponent(store, match, entry.team.id)}',
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: const TextStyle(fontSize: 12.5, color: kInk),
+                      ),
+                    ),
+                    const SizedBox(width: 8),
+                    Text(
+                      formatDate(match.date),
+                      style: const TextStyle(fontSize: 11, color: kInkSoft),
+                    ),
+                    const SizedBox(width: 8),
+                    Text(
+                      match.phaseLabel,
+                      style: TextStyle(
+                        fontSize: 11.5,
+                        fontWeight: FontWeight.w700,
+                        color: switch (match.phase) {
+                          MatchPhase.played => kPrimary,
+                          MatchPhase.ended => kInkSoft,
+                          MatchPhase.upcoming => kAccent,
+                        },
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+        ],
+      ),
+    );
+  }
+
+  String _opponent(LeagueStore store, LeagueMatch match, String teamId) {
+    final String otherId =
+        match.homeTeamId == teamId ? match.awayTeamId : match.homeTeamId;
+    return 'ضد ${store.teamById(otherId).name}';
   }
 }

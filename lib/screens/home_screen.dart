@@ -14,9 +14,13 @@ class HomeScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final LeagueStore store = LeagueStore.instance;
+    // لو الموسم مقسّم مجموعات، ترتيب الرئيسية يبقى لمجموعة واحدة بس
+    // بدل ما يخلط ٢١ فريق في جدول واحد.
+    final List<String> groups = store.seasonGroups;
+    final bool grouped = groups.isNotEmpty;
     final List<TeamRecord> table = computeStandings(
-      teams: store.seasonTeams,
-      matches: store.seasonMatches,
+      teams: grouped ? store.teamsInGroup(groups.first) : store.seasonTeams,
+      matches: grouped ? store.matchesInGroup(groups.first) : store.seasonMatches,
     );
     final List<LeagueMatch> upcoming = store.upcomingMatches;
     final List<LeagueMatch> played = store.playedMatches.reversed.toList();
@@ -142,7 +146,7 @@ class HomeScreen extends StatelessWidget {
         ],
         SectionHeader(
           title: 'ترتيب الموسم',
-          subtitle: 'أول ٤ فرق',
+          subtitle: grouped ? '${groups.first} · أول ٤ فرق' : 'أول ٤ فرق',
         ),
         SurfaceCard(
           padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),

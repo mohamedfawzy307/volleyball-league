@@ -64,6 +64,8 @@ class LeagueFeed {
       match.applyResultJson(<String, dynamic>{
         'status': m['status'] ?? 'scheduled',
         'sets': m['sets'] ?? <dynamic>[],
+        'homeScore': m['homeScore'],
+        'awayScore': m['awayScore'],
       });
       return match;
     }).toList();
