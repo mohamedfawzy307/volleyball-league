@@ -303,16 +303,43 @@ table never carried, or a different competition printed on the same letterhead. 
 out rather than guessed; it needs the region's word, or a later sheet that lists the same
 five again.
 
-**Second open question — Sunday 22 Nov.** `2026-11-21_daily-43733046.jpg` prints ٢٠٢٦/١١/٢٢
-and carries three bands: eight rows at العبور ٢ / زهور مدينة نصر / م ش التجمع, seven rows
-with groups الأولى/الثانية/الرابعة at صالة الأهلى / النصر / العبور (one of them names «الشرطة»,
-which is not a 12g team), and three rows of 13 boys.
+**Sunday 22 Nov — resolved.** `2026-11-21_daily-43733046.jpg` prints ٢٠٢٦/١١/٢٢ and the
+zoomed المرحلة column reads three bands: «براعم ١٢ بنين مواليد ٢٠١٥» (rows 1-8),
+«أشبال ١٣ بنين مواليد ٢٠١٣/٢٠١٤» (rows 9-16) and «بنات ١٣» (rows 17-19). The earlier read of
+rows 9-16 as 12 girls was wrong; «الشرطة» is a 13 boys team, which is why nothing matched.
 
-The eight rows match **no** 12 boys fixture on 22 Nov, and the seven match **no** 12 girls
-fixture on 22 Nov. So either the band is an age group the feed does not carry under that
-name, or the date is not 22 Nov. The band was read as «١٢ سنة» and that reading is not
-trustworthy at this size; it needs a zoomed re-read of the المرحلة column before anything
-is loaded. Nothing was added.
+The three «بنات ١٣» rows are group 1's **round 3**:
+
+| # | match | time | court |
+|---|---|---|---|
+| 17 | زهور مدينة نصر × هليوبوليس الشروق ب | 17:00 | مدينة نصر |
+| 18 | السكة الحديد × دجلة المعادى أ | 18:30 | مدينة نصر |
+| 19 | مدينة نصر × أكاديمية أتاك | 20:00 | مدينة نصر |
+
+The 18 Nov page carries groups 2-8 only, so group 1's round 3 is not on it: it was played
+on **Sunday 22 Nov**, not Wednesday 18 Nov. The feed keeps the booklet's 18 Nov. Another
+one-day-plus shift, same class as the 12g 1-2 Dec case; recorded, not changed.
+
+**Friday 27 Nov — held, not loaded.** `2026-11-26_daily-b1147c71.jpg` prints ٢٠٢٦/١١/٢٧ and
+carries ten rows on a day none of these stages has a round on:
+
+| # | stage | match | time | court |
+|---|---|---|---|---|
+| 1 | 13g | الصيد بالقطامية × بلاتينيوم | 18:00 | الصيد بالقطامية |
+| 2 | 12g | دجلة المعادى × هليوبوليس الشروق ب | 13:00 | دجلة اللوتس |
+| 3 | 12g | دجلة شيراتون × زهور مدينة نصر | 14:00 | دجلة اللوتس |
+| 4 | 12g | دجلة اللوتس × الطيران | 15:00 | دجلة اللوتس |
+| 5 | 12g | الأهلى × هليوبوليس الشروق أ | 13:00 | الشمس ١ |
+| 6 | 12g | دجلة التجمع × هليوبوليدو | 14:00 | الشمس ١ |
+| 7 | 12g | الشمس × جرين هيلز | 15:00 | الشمس ١ |
+| 8 | 11b | هليوبوليس الشروق × زهور مدينة نصر | 13:00 | الشمس ٢ |
+| 9 | 11b | دجلة شيراتون × بترو جيت أ | 14:00 | الشمس ٢ |
+| 10 | 11b | الشمس × الأهلى | 15:00 | الشمس ٢ |
+
+None of the ten is in the feed on 27 Nov. Four of the 12g pairs (rows 2, 3, 6, 7) do not
+appear anywhere in the 12g table, so this is either a make-up day for postponed rounds or a
+ninth 12g round the amended table never carried. Held with the 20 Nov rows until the user
+says what these Friday sheets are.
 
 Pages not read yet: 11-23, 11-26, 11-27, 11-28, 12-03, 12-04, 12-05, 12-07 (filenames;
 printed dates to be taken from each banner).
