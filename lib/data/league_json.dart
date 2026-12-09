@@ -57,6 +57,9 @@ class LeagueFeed {
         venue: (m['venue'] as String?) ?? '',
         homeTeamId: m['home'] as String,
         awayTeamId: m['away'] as String,
+        group: (m['group'] as String?)?.trim().isEmpty ?? true
+            ? null
+            : (m['group'] as String).trim(),
       );
       match.applyResultJson(<String, dynamic>{
         'status': m['status'] ?? 'scheduled',

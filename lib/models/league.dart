@@ -55,6 +55,7 @@ class LeagueMatch {
     required this.venue,
     required this.homeTeamId,
     required this.awayTeamId,
+    this.group,
     this.status = MatchStatus.scheduled,
     List<SetScore>? sets,
   }) : sets = sets ?? <SetScore>[];
@@ -67,6 +68,9 @@ class LeagueMatch {
   final String venue;
   final String homeTeamId;
   final String awayTeamId;
+
+  /// اسم المجموعة في الأدوار التمهيدية، أو null لو المسابقة من غير مجموعات.
+  final String? group;
   MatchStatus status;
   List<SetScore> sets;
 

@@ -1,5 +1,3 @@
-import 'package:flutter_localizations/flutter_localizations.dart'
-    show GlobalWidgetsLocalizations;
 import 'package:material_ui/material_ui.dart';
 
 import 'data/league_store.dart';
@@ -35,10 +33,7 @@ class _VolleyballLeagueAppState extends State<VolleyballLeagueApp> {
           theme: buildTheme(),
           locale: const Locale('ar'),
           supportedLocales: const <Locale>[Locale('ar'), Locale('en')],
-          localizationsDelegates: const <LocalizationsDelegate<dynamic>>[
-            GlobalMaterialLocalizations.delegate,
-            GlobalWidgetsLocalizations.delegate,
-          ],
+          localizationsDelegates: GlobalMaterialLocalizations.delegates,
           home: AppShell(),
         );
       },

@@ -153,6 +153,34 @@ class LeagueStore extends ChangeNotifier {
     return list;
   }
 
+  /// مجموعات الموسم المختار بترتيب ظهورها في الـfeed.
+  /// فاضية لو المسابقة من غير مجموعات (دوري واحد).
+  List<String> get seasonGroups {
+    final List<String> order = <String>[];
+    for (final LeagueMatch m in matches) {
+      if (m.seasonId != selectedSeasonId) continue;
+      final String? g = m.group;
+      if (g != null && g.isNotEmpty && !order.contains(g)) order.add(g);
+    }
+    return order;
+  }
+
+  /// مباريات مجموعة واحدة داخل الموسم المختار.
+  List<LeagueMatch> matchesInGroup(String group) => seasonMatches
+      .where((LeagueMatch m) => m.group == group)
+      .toList();
+
+  /// فرق مجموعة واحدة، مستخرجة من مبارياتها.
+  List<Team> teamsInGroup(String group) {
+    final Set<String> ids = <String>{
+      for (final LeagueMatch m in matchesInGroup(group))
+        ...<String>[m.homeTeamId, m.awayTeamId],
+    };
+    final List<Team> list = teams.where((Team t) => ids.contains(t.id)).toList();
+    list.sort((Team a, Team b) => a.name.compareTo(b.name));
+    return list;
+  }
+
   List<LeagueMatch> get playedMatches =>
       seasonMatches.where((LeagueMatch m) => m.isPlayed).toList();
 
