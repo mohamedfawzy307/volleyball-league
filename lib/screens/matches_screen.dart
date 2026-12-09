@@ -163,14 +163,6 @@ class _MatchCard extends StatelessWidget {
                   padding: EdgeInsets.only(left: 6),
                   child: Icon(Icons.play_circle_fill, size: 15, color: kAccent),
                 ),
-              Flexible(
-                child: Text(
-                  match.venue,
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  style: const TextStyle(fontSize: 11.5, color: kInkSoft),
-                ),
-              ),
             ],
           ),
           const SizedBox(height: 10),
@@ -181,7 +173,7 @@ class _MatchCard extends StatelessWidget {
               Expanded(
                 child: Text(
                   home.name,
-                  maxLines: 1,
+                  maxLines: 2,
                   overflow: TextOverflow.ellipsis,
                   style: const TextStyle(
                     fontSize: 14.5,
@@ -196,7 +188,7 @@ class _MatchCard extends StatelessWidget {
               Expanded(
                 child: Text(
                   away.name,
-                  maxLines: 1,
+                  maxLines: 2,
                   textAlign: TextAlign.left,
                   overflow: TextOverflow.ellipsis,
                   style: const TextStyle(
@@ -208,6 +200,20 @@ class _MatchCard extends StatelessWidget {
               ),
               const SizedBox(width: 8),
               TeamBadge(team: away, size: 30),
+            ],
+          ),
+          // الملعب في سطر لوحده: اسم الملعب بيتعرض كامل ومش بيتقصّر بـ«...».
+          const SizedBox(height: 8),
+          Row(
+            children: <Widget>[
+              const Icon(Icons.place_outlined, size: 13, color: kInkSoft),
+              const SizedBox(width: 4),
+              Expanded(
+                child: Text(
+                  match.venue,
+                  style: const TextStyle(fontSize: 11.5, color: kInkSoft),
+                ),
+              ),
             ],
           ),
         ],
