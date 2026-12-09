@@ -360,6 +360,15 @@ rather than from its own fixture table. It needs the 11 girls table.
 **12 boys run on Fridays.** Three Sunday pages (8, 15 Nov and 6 Dec) print the same 12 boys
 rounds the feed carries on the Friday two days earlier. The feed keeps the booklet, as agreed.
 
+**Friday 20 Nov — held, not loaded.** `2026-11-19_daily-d49cd81a.jpg` prints ٢٠٢٦/١١/٢٠ and
+carries 9 girls (rows 1-2), 10 girls (rows 3-10) and the five 11 boys rows already listed
+above (rows 11-15). None of the fifteen is in the feed on 20 Nov: 10 girls play Saturdays and
+11 boys Thursdays, so this is the same Friday-sheet pattern as 27 Nov and 4 Dec. Held.
+
+One row on that page is a new state: row 8, دجلة المعادى × جرين هيلز, is printed **«ملغى»**
+with «لا الغي» in the court column, i.e. the match was called off. That is not «مؤجل» and the
+app has no cancelled state yet.
+
 **Saturday 5 Dec — all 20 rows found.** `2026-12-04_daily-833ddb58.jpg` prints ٢٠٢٦/١٢/٠٥:
 10 boys rows 1-5 and 10 girls rows 6-20, every row on that date with the same court and slot.
 
@@ -460,7 +469,7 @@ no new date for any of them, so their dates and courts stay as the tables have t
 ## Tally
 
 29 of the 30 daily pages are transcribed into `tools/sheets/daily/` and checked against the
-feed with `tools/check_daily.py`. Pages still without a transcription file: 2026-11-19_daily-d49cd81a.jpg.
+feed with `tools/check_daily.py`. 
 
 What the pages show overall: the sheets confirm the loaded tables match by match for every
 stage the feed carries, apart from the date shifts and kick-off differences recorded above.
