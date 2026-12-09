@@ -30,7 +30,7 @@ class _VolleyballLeagueAppState extends State<VolleyballLeagueApp> {
       animation: LeagueStore.instance,
       builder: (BuildContext context, Widget? child) {
         return MaterialApp(
-          title: 'دوري الكرة الطايرة',
+          title: 'Cairo Volleyball',
           debugShowCheckedModeBanner: false,
           theme: buildTheme(),
           locale: const Locale('ar'),

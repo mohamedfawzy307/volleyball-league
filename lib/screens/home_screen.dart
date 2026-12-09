@@ -33,7 +33,7 @@ class HomeScreen extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: <Widget>[
                   const Text(
-                    'دوري الكرة الطايرة',
+                    'Cairo Volleyball',
                     style: TextStyle(
                       fontSize: 24,
                       fontWeight: FontWeight.w700,
