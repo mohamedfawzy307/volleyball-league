@@ -35,8 +35,6 @@ class StandingsScreen extends StatelessWidget {
             Pill(label: store.selectedSeason.name, color: kPrimary),
           ],
         ),
-        const SizedBox(height: 12),
-        const SampleDataNote(),
         const SizedBox(height: 16),
         SurfaceCard(
           padding: const EdgeInsets.fromLTRB(8, 12, 8, 8),

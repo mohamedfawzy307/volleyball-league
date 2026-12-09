@@ -4,7 +4,7 @@ import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../models/league.dart';
-import 'sample_data.dart';
+import 'league_data.dart' as data;
 
 /// مخزن بيانات الدوري: بيانات البداية + أي تعديلات يحفظها المستخدم على الجهاز.
 class LeagueStore extends ChangeNotifier {
@@ -16,18 +16,18 @@ class LeagueStore extends ChangeNotifier {
   static const String _videosKey = 'vl.videos.v1';
   static const String _seasonKey = 'vl.season.v1';
 
-  final List<Season> seasons = sampleSeasons;
-  final List<Team> teams = sampleTeams;
-  final List<Tournament> tournaments = sampleTournaments;
+  final List<Season> seasons = data.seasons;
+  final List<Team> teams = data.teams;
+  final List<Tournament> tournaments = data.tournaments;
 
   List<LeagueMatch> matches = <LeagueMatch>[];
   List<LeagueVideo> videos = <LeagueVideo>[];
-  String selectedSeasonId = currentSeasonId;
+  String selectedSeasonId = data.currentSeasonId;
   bool loaded = false;
 
   Future<void> load() async {
-    matches = buildSampleMatches();
-    videos = buildSampleVideos();
+    matches = data.buildMatches();
+    videos = <LeagueVideo>[];
     try {
       final SharedPreferences prefs = await SharedPreferences.getInstance();
       final String? rawMatches = prefs.getString(_matchesKey);
@@ -179,13 +179,13 @@ class LeagueStore extends ChangeNotifier {
   }
 
   Future<void> resetAll() async {
-    matches = buildSampleMatches();
-    videos = buildSampleVideos();
-    selectedSeasonId = currentSeasonId;
+    matches = data.buildMatches();
+    videos = <LeagueVideo>[];
+    selectedSeasonId = data.currentSeasonId;
     notifyListeners();
     await _persistMatches();
     await _persistVideos();
-    await _write(_seasonKey, currentSeasonId);
+    await _write(_seasonKey, data.currentSeasonId);
   }
 
   Future<void> _persistMatches() async {
