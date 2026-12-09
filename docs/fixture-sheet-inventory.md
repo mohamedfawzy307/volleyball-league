@@ -523,3 +523,24 @@ Why the rest still do not attach, row by row class:
 - 2 were already in the app.
 
 The app now carries two real results: `m9g-29` and `m13g-p101`.
+
+## Second results sweep (9 Dec, 82 new rows)
+
+The wider sweep of the same pages returned 82 more rows. 22 of them are inside the nine
+competitions and all 22 attached to a fixture (`tools/load_more_results.py`, `--write`); the
+other 60 are outside the nine stages (بطولة الجمهورية، منطقة الجيزة، الإسكندرية، الممتاز،
+كأس الأردن) and were left out.
+
+Two rows needed care and were loaded as the post lists them:
+- 10 girls, 5 Dec, زهور التجمع 3-0 التنمية الشبابية بالتجمع — the post prints the score in the
+  other team order (٠/٣); the winner follows the post's own team order.
+- 10 boys, 28 Nov, دجلة التجمع 0-3 الأهلى — same pattern.
+
+One row carries a dispute: 10 girls, 5 Dec, الأهلى 3-0 العبور — a comment on the post says 2-1.
+The post itself says 3-0, and that is what is loaded.
+
+The one 13 girls row that had four candidate fixtures on 9 Dec was resolved to هليوبوليس ب ×
+طيران التجمع at ملعب الغابة, which is the pair and the court the post names.
+
+Feed after: 739 matches, 24 played, 6 postponed, 1 cancelled. نصر × دجلة اللوتس (9 girls,
+4 Dec) stays as it was: the table shows it played with no sets and the post has no score.
